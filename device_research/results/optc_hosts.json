@@ -1,0 +1,431 @@
+{
+ "rule": {
+  "label_files": "ground_truth_corrected_sc{scenario}_updated.csv",
+  "scenarios": [
+   1,
+   2,
+   3
+  ],
+  "test_days": [
+   "2019-09-20",
+   "2019-09-21",
+   "2019-09-22",
+   "2019-09-23",
+   "2019-09-24",
+   "2019-09-25"
+  ]
+ },
+ "train_days": [
+  "2019-09-16",
+  "2019-09-17",
+  "2019-09-18",
+  "2019-09-19"
+ ],
+ "hosts": [
+  {
+   "host": 5,
+   "labels": {
+    "sc2": 25
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17",
+    "2019-09-18",
+    "2019-09-19"
+   ],
+   "missing_test_days": [
+    "2019-09-20",
+    "2019-09-21",
+    "2019-09-22"
+   ],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 511444802
+  },
+  {
+   "host": 10,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17",
+    "2019-09-18",
+    "2019-09-19"
+   ],
+   "missing_test_days": [
+    "2019-09-20",
+    "2019-09-21",
+    "2019-09-22"
+   ],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 501884241
+  },
+  {
+   "host": 51,
+   "labels": {
+    "sc3": 56
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": true,
+   "bytes_all_days": 1936350027
+  },
+  {
+   "host": 69,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2013140151
+  },
+  {
+   "host": 104,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 1852205141
+  },
+  {
+   "host": 170,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2365113034
+  },
+  {
+   "host": 201,
+   "labels": {
+    "sc1": 216
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": true,
+   "bytes_all_days": 2377575326
+  },
+  {
+   "host": 203,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2047491036
+  },
+  {
+   "host": 205,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2003668033
+  },
+  {
+   "host": 255,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 1996210837
+  },
+  {
+   "host": 321,
+   "labels": {
+    "sc1": 1
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 1841290677
+  },
+  {
+   "host": 351,
+   "labels": {
+    "sc3": 12
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": true,
+   "bytes_all_days": 2397521469
+  },
+  {
+   "host": 355,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2029839777
+  },
+  {
+   "host": 358,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2049092286
+  },
+  {
+   "host": 402,
+   "labels": {
+    "sc1": 213
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": true,
+   "bytes_all_days": 2204802430
+  },
+  {
+   "host": 419,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2378292404
+  },
+  {
+   "host": 462,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [],
+   "missing_test_days": [],
+   "selected": true,
+   "earlier_set": false,
+   "bytes_all_days": 2052182423
+  },
+  {
+   "host": 501,
+   "labels": {
+    "sc2": 65
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": true,
+   "bytes_all_days": 1755683890
+  },
+  {
+   "host": 503,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1422612457
+  },
+  {
+   "host": 559,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1514565575
+  },
+  {
+   "host": 609,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1533230961
+  },
+  {
+   "host": 618,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1758934518
+  },
+  {
+   "host": 660,
+   "labels": {
+    "sc1": 4
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1537175433
+  },
+  {
+   "host": 771,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1733320338
+  },
+  {
+   "host": 811,
+   "labels": {
+    "sc2": 3
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1514501327
+  },
+  {
+   "host": 851,
+   "labels": {
+    "sc2": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1692190636
+  },
+  {
+   "host": 874,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1710479957
+  },
+  {
+   "host": 955,
+   "labels": {
+    "sc1": 2
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1533975326
+  },
+  {
+   "host": 974,
+   "labels": {
+    "sc2": 5
+   },
+   "missing_train_days": [
+    "2019-09-16",
+    "2019-09-17"
+   ],
+   "missing_test_days": [],
+   "selected": false,
+   "earlier_set": false,
+   "bytes_all_days": 1786336756
+  }
+ ],
+ "selected": [
+  51,
+  69,
+  104,
+  170,
+  201,
+  203,
+  205,
+  255,
+  321,
+  351,
+  355,
+  358,
+  402,
+  419,
+  462
+ ],
+ "download_hosts": [
+  69,
+  104,
+  170,
+  203,
+  205,
+  255,
+  321,
+  355,
+  358,
+  419,
+  462
+ ],
+ "download_bytes": 22628525799,
+ "selected_bytes": 31544775051
+}

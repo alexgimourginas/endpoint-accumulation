@@ -1,0 +1,279 @@
+{
+ "rows": 102011,
+ "periods": 16,
+ "time_range": [
+  "2024-10-28 08:51:44.254000+00:00",
+  "2024-12-22 16:33:38.270000+00:00"
+ ],
+ "hosts": {
+  "DESKTOP-DS4FBF4": {
+   "first": "2024-10-29 18:23:24.505000+00:00",
+   "last": "2024-12-10 20:54:27.988000+00:00",
+   "rows": 3435
+  },
+  "Maryam": {
+   "first": "2024-10-28 08:51:44.254000+00:00",
+   "last": "2024-12-22 16:33:38.270000+00:00",
+   "rows": 962
+  },
+  "agent1": {
+   "first": "2024-12-01 18:33:19.587000+00:00",
+   "last": "2024-12-22 14:45:41.378000+00:00",
+   "rows": 17665
+  },
+  "wazuh-agent": {
+   "first": "2024-11-07 07:22:08.694000+00:00",
+   "last": "2024-12-09 20:44:19.409000+00:00",
+   "rows": 23772
+  },
+  "window-agent3": {
+   "first": "2024-11-25 20:23:44.579000+00:00",
+   "last": "2024-12-22 14:45:41.375000+00:00",
+   "rows": 56177
+  }
+ },
+ "rows_by_channel": {
+  "Microsoft-Windows-Sysmon/Operational": 57634,
+  "Application": 23103,
+  "none (Wazuh syscheck or manager)": 11410,
+  "System": 5983,
+  "Security": 3881
+ },
+ "scenarios_in_manifest": 36,
+ "scenario_names": {
+  "S01": "admin@338",
+  "S02": "APT 30",
+  "S03": "APT1",
+  "S04": "APT12",
+  "S05": "APT19",
+  "S06": "APT3",
+  "S07": "APT41",
+  "S08": "Aquatic Panda",
+  "S09": "Axiom",
+  "S10": "BlackTech",
+  "S11": "Cinnamon Tempest",
+  "S12": "Elderwood",
+  "S13": "IndigoZebra",
+  "S14": "Leviathan",
+  "S15": "LuminousMoth",
+  "S16": "menuPass",
+  "S17": "Mofang",
+  "S18": "Naikon",
+  "S19": "PittyTiger",
+  "S20": "Putter Panda",
+  "S21": "Suckfly",
+  "S22": "TA459",
+  "S23": "Tonto Team",
+  "S24": "Deep Panda",
+  "S25": "GALLIUM",
+  "S26": "Ke3chang",
+  "S27": "APT 5",
+  "S28": "Chimera",
+  "S29": "Earth Lusca",
+  "S30": "Winnti Group",
+  "S31": "ZIRCONIUM",
+  "S32": "Mustang Panda",
+  "S33": "BRONZE BUTLER",
+  "S34": "Rocke",
+  "S35": "Volt Typhoon",
+  "S36": "Threat Group-3390"
+ },
+ "eid1": {
+  "rows": 20814,
+  "with_command_line": 20814,
+  "with_parent_image": 20772,
+  "with_process_guid": 20814,
+  "with_mitre_tag": 20698,
+  "by_host": {
+   "window-agent3": 15581,
+   "wazuh-agent": 4677,
+   "DESKTOP-DS4FBF4": 556
+  },
+  "wazuh_rule_levels": {
+   "3": 10471,
+   "4": 8098,
+   "6": 940,
+   "10": 655,
+   "12": 557,
+   "14": 93
+  },
+  "top_rules": {
+   "Windows command prompt started by an abnormal process": 6791,
+   "Suspicious Windows cmd shell execution": 3877,
+   "Discovery activity executed": 2783,
+   "Powershell was used to delete files or directories": 1307,
+   "A net.exe account discovery command was initiated": 1147,
+   "A C:\\\\Windows\\\\System32\\\\net.exe binary was started by a Windows cmd shell": 1117,
+   "Powershell script compiling code using CSC.exe, possible malware drop": 612,
+   "Value added to registry key has Base64-like pattern": 612,
+   "Powershell process spawned Windows command shell instance": 394,
+   "Command shell started script with /c modifier": 389
+  },
+  "labels": {
+   "attack_weak": 19118,
+   "attack": 1586,
+   "unlabeled": 110
+  },
+  "attribution": {
+   "SHARED-WEAK": 19118,
+   "NARROWED": 1542,
+   "UNRESOLVED": 110,
+   "UNIQUE-MATCH": 44
+  },
+  "scenarios_any": 13,
+  "scenarios_strong": {
+   "S34": 1570,
+   "S07": 11,
+   "S35": 2,
+   "S28": 2,
+   "S36": 1
+  },
+  "top_parents": {
+   "splunkd.exe": 7869,
+   "cmd.exe": 6527,
+   "net.exe": 2536,
+   "powershell.exe": 1828,
+   "wazuh-agent.exe": 1393,
+   "wscript.exe": 193,
+   "caldera-agent3.exe": 104,
+   "svchost.exe": 56,
+   "sedlauncher.exe": 47,
+   "vmtoolsd.exe": 43
+  },
+  "unique_images": 85,
+  "image_classes": {
+   "built_in": {
+    "processes": 20341,
+    "images": 63
+   },
+   "dropped": {
+    "processes": 411,
+    "images": 20
+   },
+   "windows_other": {
+    "processes": 62,
+    "images": 2
+   }
+  },
+  "dropped_images": {
+   "c:\\users\\mari\\appdata\\roaming\\updater.exe": {
+    "processes": 78,
+    "first_seen": "2024-11-25 23:35:49.051707700+00:00"
+   },
+   "c:\\windows\\temp\\xordump.exe": {
+    "processes": 49,
+    "first_seen": "2024-11-09 11:29:35.294105+00:00"
+   },
+   "c:\\users\\mari\\appdata\\local\\temp\\t1036.003_masquerading.docx.exe": {
+    "processes": 37,
+    "first_seen": "2024-11-25 23:42:07.187279500+00:00"
+   },
+   "c:\\users\\mari\\appdata\\local\\temp\\t1036.003_masquerading.pdf.exe": {
+    "processes": 37,
+    "first_seen": "2024-11-25 23:42:09.472416700+00:00"
+   },
+   "c:\\users\\mari\\appdata\\local\\temp\\t1036.003_masquerading.ps1.exe": {
+    "processes": 35,
+    "first_seen": "2024-11-25 23:42:11.371213500+00:00"
+   },
+   "c:\\windows\\temp\\debug.exe": {
+    "processes": 33,
+    "first_seen": "2024-11-08 07:22:02.353629+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\roaming\\updater.exe": {
+    "processes": 26,
+    "first_seen": "2024-11-07 09:19:39.472750700+00:00"
+   },
+   "c:\\programdata\\cmd.exe": {
+    "processes": 25,
+    "first_seen": "2024-11-07 09:33:20.694145800+00:00"
+   },
+   "c:\\lsm.exe": {
+    "processes": 12,
+    "first_seen": "2024-11-07 17:06:55.658777300+00:00"
+   },
+   "c:\\users\\mari\\appdata\\local\\temp\\t1106.exe": {
+    "processes": 12,
+    "first_seen": "2024-12-04 00:31:02.831156400+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\local\\temp\\t1036.003_masquerading.pdf.exe": {
+    "processes": 11,
+    "first_seen": "2024-11-07 09:32:27.892106400+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\local\\temp\\t1036.003_masquerading.ps1.exe": {
+    "processes": 11,
+    "first_seen": "2024-11-07 09:32:30.171801100+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\local\\temp\\t1036.003_masquerading.docx.exe": {
+    "processes": 11,
+    "first_seen": "2024-11-07 09:32:27.755355900+00:00"
+   },
+   "c:\\windows\\temp\\lsass.exe": {
+    "processes": 9,
+    "first_seen": "2024-11-07 17:08:45.649380300+00:00"
+   },
+   "c:\\users\\mari\\appdata\\roaming\\notepad.exe": {
+    "processes": 8,
+    "first_seen": "2024-12-03 12:23:08.492703300+00:00"
+   },
+   "c:\\users\\maryam\\67baa5_gup.exe": {
+    "processes": 6,
+    "first_seen": "2024-12-04 00:29:51.784453900+00:00"
+   },
+   "c:\\users\\mari\\appdata\\local\\temp\\svchost.exe": {
+    "processes": 5,
+    "first_seen": "2024-11-25 23:23:21.073717500+00:00"
+   },
+   "c:\\users\\maryam\\externalpayloads\\gpginstall.exe": {
+    "processes": 3,
+    "first_seen": "2024-12-06 19:46:29.857819300+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\roaming\\notepad.exe": {
+    "processes": 2,
+    "first_seen": "2024-11-07 17:07:51.681914200+00:00"
+   },
+   "c:\\users\\maryam\\appdata\\local\\temp\\t1106.exe": {
+    "processes": 1,
+    "first_seen": "2024-12-04 00:31:35.554096900+00:00"
+   }
+  },
+  "top_images": {
+   "c:\\windows\\system32\\cmd.exe": 7692,
+   "c:\\windows\\system32\\windowspowershell\\v1.0\\powershell.exe": 2060,
+   "c:\\windows\\syswow64\\net.exe": 1394,
+   "c:\\windows\\system32\\net.exe": 1357,
+   "c:\\windows\\system32\\net1.exe": 1291,
+   "c:\\windows\\syswow64\\net1.exe": 1245,
+   "c:\\windows\\system32\\curl.exe": 983,
+   "c:\\windows\\microsoft.net\\framework64\\v4.0.30319\\csc.exe": 636,
+   "c:\\windows\\system32\\reg.exe": 612,
+   "c:\\windows\\system32\\sc.exe": 523,
+   "c:\\windows\\system32\\wscript.exe": 383,
+   "c:\\windows\\system32\\whoami.exe": 193,
+   "c:\\windows\\system32\\regsvr32.exe": 155,
+   "c:\\windows\\system32\\cmdkey.exe": 132,
+   "c:\\windows\\system32\\schtasks.exe": 101,
+   "c:\\windows\\system32\\rundll32.exe": 100,
+   "c:\\windows\\system32\\tasklist.exe": 99,
+   "c:\\windows\\system32\\wevtutil.exe": 89,
+   "c:\\windows\\system32\\xcopy.exe": 88,
+   "c:\\windows\\system32\\takeown.exe": 85,
+   "c:\\windows\\system32\\bitsadmin.exe": 85,
+   "c:\\users\\mari\\appdata\\roaming\\updater.exe": 78,
+   "c:\\windows\\system32\\ping.exe": 72,
+   "c:\\windows\\system32\\esentutl.exe": 67,
+   "c:\\windows\\system32\\query.exe": 64
+  }
+ },
+ "labels_all_rows": {
+  "attack_weak": 89820,
+  "attack": 6286,
+  "unlabeled": 5905
+ },
+ "derived_label_all_rows": {
+  "technique-tagged": 63491,
+  "untagged": 38392,
+  "technique-unmatched": 86,
+  "NA": 42
+ }
+}

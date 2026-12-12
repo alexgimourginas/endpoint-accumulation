@@ -1,0 +1,322 @@
+{
+ "attacks": [
+  {
+   "capture": "h1-s1",
+   "labeled": 21,
+   "observable": 13,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 220,
+   "benign_medium_plus": 0,
+   "events": 453,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-s2",
+   "labeled": 8,
+   "observable": 7,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 311,
+   "benign_medium_plus": 0,
+   "events": 620,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-s3",
+   "labeled": 17,
+   "observable": 16,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 323,
+   "benign_medium_plus": 0,
+   "events": 661,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-s4",
+   "labeled": 23,
+   "observable": 20,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 308,
+   "benign_medium_plus": 0,
+   "events": 638,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m1",
+   "labeled": 18,
+   "observable": 15,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 646,
+   "benign_medium_plus": 0,
+   "events": 1305,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m2",
+   "labeled": 8,
+   "observable": 7,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 295,
+   "benign_medium_plus": 0,
+   "events": 588,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m3",
+   "labeled": 8,
+   "observable": 7,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 293,
+   "benign_medium_plus": 0,
+   "events": 582,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m4",
+   "labeled": 9,
+   "observable": 7,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 276,
+   "benign_medium_plus": 0,
+   "events": 548,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m5",
+   "labeled": 35,
+   "observable": 33,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 406,
+   "benign_medium_plus": 0,
+   "events": 806,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h1-m6",
+   "labeled": 14,
+   "observable": 11,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 306,
+   "benign_medium_plus": 0,
+   "events": 618,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m1",
+   "labeled": 5,
+   "observable": 5,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 449,
+   "benign_medium_plus": 0,
+   "events": 808,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m2",
+   "labeled": 5,
+   "observable": 5,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 514,
+   "benign_medium_plus": 0,
+   "events": 969,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m3",
+   "labeled": 5,
+   "observable": 4,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 244,
+   "benign_medium_plus": 0,
+   "events": 483,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m4",
+   "labeled": 5,
+   "observable": 3,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 294,
+   "benign_medium_plus": 0,
+   "events": 579,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m5",
+   "labeled": 5,
+   "observable": 3,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 281,
+   "benign_medium_plus": 0,
+   "events": 556,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "capture": "h2-m6",
+   "labeled": 5,
+   "observable": 4,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "benign_processes": 291,
+   "benign_medium_plus": 0,
+   "events": 575,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  }
+ ],
+ "hosts": [
+  {
+   "host": "h1",
+   "labeled": 161,
+   "observable": 136,
+   "medium_plus": 0,
+   "high_plus": 0
+  },
+  {
+   "host": "h2",
+   "labeled": 30,
+   "observable": 24,
+   "medium_plus": 0,
+   "high_plus": 0
+  }
+ ],
+ "benign": [
+  {
+   "host": "h1",
+   "days": 1.54,
+   "events": 21432,
+   "processes": 10724,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "false_alerts_per_week": 0.0,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  },
+  {
+   "host": "h2",
+   "days": 1.67,
+   "events": 23628,
+   "processes": 11842,
+   "medium_plus": 0,
+   "high_plus": 0,
+   "false_alerts_per_week": 0.0,
+   "max_score": 0.0,
+   "fired": {
+    "L2": 0,
+    "L3": 0
+   }
+  }
+ ],
+ "rules_can_fire": {
+  "R1": {
+   "desc": "agent suspicious flag",
+   "can_fire": false
+  },
+  "R2": {
+   "desc": "known-bad process name",
+   "can_fire": true
+  },
+  "R3": {
+   "desc": "USB-launched executable",
+   "can_fire": false
+  },
+  "R4": {
+   "desc": "sustained CPU spike",
+   "can_fire": false
+  },
+  "R5": {
+   "desc": "brief CPU spike",
+   "can_fire": false
+  },
+  "R6": {
+   "desc": "security component disabled",
+   "can_fire": false
+  },
+  "L2": {
+   "desc": "autoencoder on Linux syscall traces",
+   "can_fire": false
+  }
+ },
+ "layer2_loaded": true,
+ "rules_fired": {}
+}

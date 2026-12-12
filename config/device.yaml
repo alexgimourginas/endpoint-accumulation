@@ -1,0 +1,219 @@
+# Device model v2 (score/device). Used by the paper experiments and later the app.
+# Points, sizes and training settings were fixed here before the accumulator experiments and not tuned on test data.
+
+composite_cap: 100
+
+# Tier lower bounds, same as v1 (the prior composite model)
+tiers:
+  low: 15
+  medium: 35
+  high: 60
+  critical: 85
+
+# LAYER 1: SigmaHQ process_creation rules on Sysmon EID 1
+layer1_sigma:
+  cap: 65
+  level_points:
+    informational: 0
+    low: 10
+    medium: 20
+    high: 35
+    critical: 50
+  rules:
+    repo: https://github.com/SigmaHQ/sigma
+    commit: 05d1031f537e830b76da53bae2400c5814c89165
+    commit_date: "2026-10-21"
+    # Under DATA_DIR. Rules are DRL 1.1 licensed and stay out of Git.
+    checkout_dir: sigma
+    rules_subdir: rules/windows/process_creation
+    statuses: [stable, test, experimental]
+
+# LAYER 2: autoencoder on hashed command-line, image and parent image tokens
+layer2_windows:
+  feature_size: 1024
+  cap: 20
+  threshold_percentile: 99
+  # Same family as v1: d -> max(h1, d/h1_div) -> dropout -> max(h2, d/h2_div) -> max(h1, d/h1_div) -> d
+  h1_min: 64
+  h1_div: 8
+  h2_min: 32
+  h2_div: 32
+  dropout: 0.2
+  epochs: 100
+  batch_size: 32
+  seeds: [1, 2, 3, 4, 5]
+
+# CALIBRATED EVIDENCE AND ACCUMULATION (device-v2-calibrated). All values are PLACEHOLDERS.
+calibrated:
+  # Raw score -> points: p = (1 + #calibrate processes scoring >= s) / (n + 1)
+  # points = cap x min(1, -log10(p) / -log10(p_floor)), and 0 when p > p_zero
+  p_floor: 0.0001
+  p_zero: 0.01
+
+  sources:
+    sigma:
+      cap: 50
+      # Raw weight per matched rule before calibration
+      level_weights:
+        informational: 0.5
+        low: 1
+        medium: 2
+        high: 4
+        critical: 8
+      # A rule's weight is divided by (1 + its train fires per host-week / this rate)
+      noisy_fires_per_host_week: 1
+    novelty:
+      cap: 30
+    autoencoder:
+      cap: 30
+      feature_size: 1024
+
+  fusion:
+    cap: 100
+    methods: [additive, max, noisy_or]
+
+  # Accumulators run over process creation events, per host stream, never across captures
+  accumulators:
+    fixed_windows_s: [600, 3600, 86400]
+    half_lives_s: [60, 3600, 86400]
+    cusum:
+      # k = max(k_min, k_mult x mean fused evidence per calibrate process)
+      k_mult: 2.0
+      k_min: 0.1
+
+  # Alert thresholds are set on the calibrate split for these false alerts per host per week
+  budgets_per_host_week: [1, 2, 5]
+  # One alert per host per this many seconds (alerts inside it are the same episode)
+  alert_dedup_s: 3600
+  # State episodes (device-v2-adaptive): one alert per host while its score stays at or above threshold.
+  # The episode closes at the first event below threshold at least this long after the last one above it,
+  # so stateless scorers (event only) do not raise a new alert for every hit in one burst.
+  alert_cooldown_s: 600
+  days_per_week: 7
+
+# NAMED PRIOR-WORK BASELINES (research-strengthen). Pre-registered before any run. Same calibrated evidence, the
+# same leave-one-day-out thresholds, budgets and state episodes as every other detector, per host stream.
+prior_baselines:
+  # Risk-based alerting as in Uetz, Boenninghausen, Hacklaender-Jansen, Henze, "Can Risk-Based Alerting Mitigate
+  # Cybersecurity Alert Fatigue?", arXiv 2609.02465 (2026), CATS suite (github.com/962012d09b/cats @ 628cf48,
+  # no licence, so reimplemented from its modules level_score, accumulated_risk and variety).
+  rba:
+    # Alerts: every Sigma rule matched by a process is one alert (type = rule id, level = rule level); a process
+    # with novelty points > 0 is one alert of type "novelty", with autoencoder points > 0 one of type "autoencoder"
+    # (points > 0 means p <= p_zero against the calibration days).
+    level_scores: {informational: 0.0, low: 0.25, medium: 0.5, high: 0.75, critical: 1.0}
+    # CATS gives alerts from a source without a level mapping its undecided score
+    unlevelled_score: 0.5
+    # Modules, grouped by host (the evaluation stream). CATS normalisation, box window:
+    #   accumulation = 1 - 0.5^(n / (1 + expected additional alerts in the window))
+    #   variety      = 1 - 0.5^(distinct types / (1 + sum over other types of P(>= 1 alert of that type in window)))
+    # with expected counts from per-host alert rates (all alerts, and per type, Poisson as in CATS) measured on
+    # the calibration days: the train folds for out-of-fold scores, all calibration days for test.
+    accumulation_window_s: 60
+    variety_window_s: 3600
+    window_shape: box
+    # The paper's mean optimised weights (Rule Level 0.12, Accumulation 1m 0.24, Variety 1h 0.44, Rarity 1d 0.10,
+    # Aperiodicity 1d 0.10), restricted to the three modules used here and renormalised to sum to 1
+    weights: {level: 0.15, accumulation: 0.30, variety: 0.55}
+    combination: arithmetic_mean
+    # A process's score is the highest combined score among its alerts, 0 without alerts
+    # Two alignments: rba (trailing: the window ends at the alert, causal) and rba_centered (CATS default: the
+    # window is centred on the alert, so the alert can only be raised half the longest window later; that delay,
+    # variety_window_s / 2, is added to every detection time)
+    variants: [rba, rba_centered]
+  # Decayed aggregation in the style of NODLINK (Li et al., NDSS 2024), whose in-memory cache weights a hopset's
+  # anomaly score by eps^age, age = 10-second windows since the hopset was last updated, eps = 0.8. As specified for
+  # this study: per host stream, score = sum over windows w <= now of eps^(now - w) x (fused evidence in window w);
+  # no hopsets (NODLINK's provenance neighbourhoods of up to 10 nodes) are built.
+  nodlink:
+    window_s: 10
+    eps: 0.8
+
+# LINEAGE ACCUMULATION (device-v2-lineage). Evidence is summed along process lineage with no time decay.
+lineage:
+  # Inheritance stops at these images: their children start a new lineage. Chosen on the train days only
+  # (Jul 15-16) by the rule below; device_research/results/lineage_roots.md lists every image with its numbers.
+  # smss, wininit and services are the boot chain (ancestors of 48-49% of train processes), repmgr.exe is the
+  # Carbon Black sensor (10,677 children), svchost.exe and explorer.exe fan out to 11 and 14 child images.
+  roots: [smss.exe, wininit.exe, services.exe, repmgr.exe, svchost.exe, explorer.exe]
+  root_rule:
+    # An image is a root if its processes are ancestors of at least this share of train processes ...
+    min_descendant_share: 0.05
+    # ... or if they start at least this many distinct child images
+    min_distinct_child_images: 10
+  # Fixed OS-defined root set (device-v2-hybrid), the alternative to the data-driven rule: session, logon and
+  # service hosts that every Windows process tree passes through. Same list on every dataset.
+  os_roots: [smss.exe, csrss.exe, wininit.exe, winlogon.exe, services.exe, lsass.exe, svchost.exe, explorer.exe,
+             userinit.exe]
+
+  # Streaming state limits (score.device.online.Lineage, device-v2-harden), from
+  # device_research/experiments/lineage_eviction.py, which also checks streaming = batch (results/lineage_eviction.md).
+  online:
+    # Keep an exited process's state this long after its exit: OpTC logs children whose parent link names an
+    # already exited process, up to 122,271 s later (189 of 93,798 train links; ATLASv2 1 of 11,211, same
+    # second). Longest delay on the train days only (ATLASv2 Jul 15-16, OpTC Sep 16-19), rounded up to the hour.
+    exit_grace_s: 122400
+    # Drop a state that nothing has touched (created, or inherited by a child) for this many days, for processes
+    # that never log an exit. The train days give 2 (longest gap 1.7 days), but their 2-4 day windows cannot show
+    # longer gaps and OpTC test streams have them (System -> smss after 3.7 days), so: one week, longer than any
+    # evaluation stream. Chosen after seeing that check; detection results use the batch scores and do not change.
+    stale_after_days: 7
+
+  # Lineage scoring variants, all without time decay. Each process's score is computed from its own points and
+  # the state of its best parent (local or cross-host):
+  #   path: own fused evidence + the parent's lineage score (sum along the ancestor path)
+  #   top_m: sum of the m highest fused process scores on the ancestor path, the process included
+  #   sources: for each evidence source, the highest calibrated points it reached anywhere on the ancestor
+  #            path, summed over sources (distinct sources that fired, weighted by their points)
+  variants: [path, top_m, sources]
+  top_m: [2, 3, 5]
+  root_sets: [rule, os]
+
+  # How the variant, m and root set are chosen, per dataset, on the calibration days only. Written before any
+  # test result for these variants was computed (commit on device-v2-hybrid).
+  selection:
+    # Budget (false alerts per host-week) at which candidates are compared
+    budget: 2
+    # 1. Transfer: in each leave-one-day-out fold the threshold is set on the other calibration days and the
+    #    held-out day's false-alert episodes are counted. A candidate is feasible if, summed over folds, held-out
+    #    episodes exceed budget x held-out host-weeks by at most this many episodes.
+    max_transfer_excess: 1.0
+    # 2. Sensitivity to an a-priori attack model (not taken from any dataset): chains of processes, each a child
+    #    of the previous one, with points set to these fractions of each source's cap. The score is the number
+    #    of processes the chain needs before its last process crosses the pooled calibration threshold, averaged
+    #    over the chains and the seeds (max_chain + 1 when it never does). Lower is better.
+    probes:
+      unknown_binary: {sigma: 0.0, novelty: 0.6, autoencoder: 0.6}
+      suspicious_command: {sigma: 0.4, novelty: 0.0, autoencoder: 0.0}
+      odd_behaviour: {sigma: 0.0, novelty: 0.0, autoencoder: 0.6}
+    # Each chain repeats its pattern until max_chain
+    probe_chains: [[unknown_binary], [odd_behaviour], [unknown_binary, suspicious_command, odd_behaviour]]
+    max_chain: 20
+    # 3. Ties: the earlier entry in each list wins (simpler variant, smaller m, fixed OS roots)
+    tie_break_variants: [path, top_m, sources]
+    tie_break_roots: [os, rule]
+    # 4. No feasible candidate: steps 2 and 3 run over all candidates instead (choose() in
+    #    device_research/experiments/lineage_selection.py). Disclosed in research-freeze, not changed: this fallback has been
+    #    in the code since the rule was first committed (a658d78, 2026-10-26), before any test result, but this
+    #    comment did not state it. It decides the OpTC selection on the 15-host set (no candidate passes step 1;
+    #    path/rule is chosen by probe length). See device_research/results/freeze_summary.md, section 4.
+
+# HYBRID DETECTOR (device-v2-hybrid): alert when event-only OR lineage crosses its own threshold.
+hybrid:
+  # Share of the budget's allowed calibration episodes given to event-only; lineage gets the rest. Lineage's
+  # threshold is then raised if needed until the combined calibration episodes meet the budget.
+  event_share: 0.5
+  # Reported separately as a sweep
+  event_share_sweep: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+# CROSS-HOST LINEAGE (device-v2-hybrid): a process on host B gets a second parent on host A when a process on A
+# opened a flow to one of B's addresses on a lateral-movement port within window_s before the B process starts.
+cross_host:
+  window_s: 60
+  # Flow and process timestamps come from two hosts' clocks; a flow up to this long after the B process start
+  # still counts (OpTC sc1: 0201's RPC flow to 0402 is logged 1 s after 0402's first labeled process)
+  clock_slack_s: 5
+  # RPC endpoint mapper, NetBIOS session, SMB, WinRM; plus the dynamic RPC range used by WMI and service control
+  ports: [135, 139, 445, 5985, 5986]
+  dynamic_rpc: [49152, 65535]
+

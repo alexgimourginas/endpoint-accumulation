@@ -1,0 +1,5098 @@
+{
+ "atlasv2": {
+  "variant": "path/os",
+  "thresholds": {
+   "1": 203.26002898453896,
+   "2": 203.2600289845389,
+   "5": 101.56525607712028
+  },
+  "event_thresholds": {
+   "1": 89.05754424385964,
+   "2": 88.08689347173603,
+   "5": 66.59944622132045
+  },
+  "hybrid_thresholds": {
+   "1": [
+    89.05754424385964,
+    203.26002898453896
+   ],
+   "2": [
+    89.05754424385964,
+    203.2600289845389
+   ],
+   "5": [
+    88.08689347173603,
+    131.32709764812117
+   ]
+  },
+  "units": {
+   "h2-m1": {
+    "processes": [
+     {
+      "image": "explorer.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "userinit.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 3.0603550854763375
+      },
+      "fused": 3.0603550854763375,
+      "lineage": 3.0603550854763375
+     },
+     {
+      "image": "firefox.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 0.0
+      },
+      "fused": 16.651157929197193,
+      "lineage": 16.651157929197193
+     },
+     {
+      "image": "payload.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 52.40634814646849
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "csrss.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 84.77672315643983
+     }
+    ],
+    "peak": 84.77672315643983,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.4170850687170196,
+     "2": 0.4170850687170197,
+     "5": 0.8347020076635988
+    },
+    "missing_to_threshold": {
+     "1": 118.48330582809913,
+     "2": 118.48330582809908,
+     "5": 16.788532920680453
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.4170800842457438,
+     "2": 0.4170800842457439,
+     "5": 0.6556104816832725
+    },
+    "with_points": 3.2,
+    "linked_to_attack_parent": 2,
+    "cut_by_root": 3
+   },
+   "h2-m2": {
+    "processes": [
+     {
+      "image": "explorer.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "userinit.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 19.148051479778168,
+       "autoencoder": 3.0603550854763375
+      },
+      "fused": 22.208406565254506,
+      "lineage": 22.208406565254506
+     },
+     {
+      "image": "firefox.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 0.0
+      },
+      "fused": 16.651157929197193,
+      "lineage": 16.651157929197193
+     },
+     {
+      "image": "payload.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 52.40634814646849
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "csrss.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 84.77672315643983
+     }
+    ],
+    "peak": 84.77672315643983,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.4170850687170196,
+     "2": 0.4170850687170197,
+     "5": 0.8347020076635988
+    },
+    "missing_to_threshold": {
+     "1": 118.48330582809913,
+     "2": 118.48330582809908,
+     "5": 16.788532920680453
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.4170800842457438,
+     "2": 0.4170800842457439,
+     "5": 0.6556104816832725
+    },
+    "with_points": 4.0,
+    "linked_to_attack_parent": 2,
+    "cut_by_root": 3
+   },
+   "h2-m3": {
+    "processes": [
+     {
+      "image": "firefox.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 35.755190217271306
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 68.12556522724262
+     }
+    ],
+    "peak": 68.12556522724262,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.33516459467013365,
+     "2": 0.33516459467013376,
+     "5": 0.6707565939233558
+    },
+    "missing_to_threshold": {
+     "1": 135.13446375729634,
+     "2": 135.1344637572963,
+     "5": 33.439690849877664
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.3351569978313666,
+     "2": 0.33515699783136665,
+     "5": 0.526867701712235
+    },
+    "with_points": 2.0,
+    "linked_to_attack_parent": 2,
+    "cut_by_root": 0
+   },
+   "h2-m4": {
+    "processes": [
+     {
+      "image": "payload.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 35.755190217271306
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 68.12556522724262
+     }
+    ],
+    "peak": 68.12556522724262,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.33516459467013365,
+     "2": 0.33516459467013376,
+     "5": 0.6707565939233558
+    },
+    "missing_to_threshold": {
+     "1": 135.13446375729634,
+     "2": 135.1344637572963,
+     "5": 33.439690849877664
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.3351569978313666,
+     "2": 0.33515699783136665,
+     "5": 0.526867701712235
+    },
+    "with_points": 2.0,
+    "linked_to_attack_parent": 1,
+    "cut_by_root": 0
+   },
+   "h2-m5": {
+    "processes": [
+     {
+      "image": "payload.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 35.755190217271306
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 68.12556522724262
+     }
+    ],
+    "peak": 68.12556522724262,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.33516459467013365,
+     "2": 0.33516459467013376,
+     "5": 0.6707565939233558
+    },
+    "missing_to_threshold": {
+     "1": 135.13446375729634,
+     "2": 135.1344637572963,
+     "5": 33.439690849877664
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.3351569978313666,
+     "2": 0.33515699783136665,
+     "5": 0.526867701712235
+    },
+    "with_points": 2.0,
+    "linked_to_attack_parent": 1,
+    "cut_by_root": 0
+   },
+   "h2-m6": {
+    "processes": [
+     {
+      "image": "firefox.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 15.596899433262218
+      },
+      "fused": 35.755190217271306,
+      "lineage": 35.755190217271306
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 15.719217080774126
+      },
+      "fused": 32.37037500997131,
+      "lineage": 68.12556522724262
+     }
+    ],
+    "peak": 68.12556522724262,
+    "peak_event": 35.755190217271306,
+    "peak_over_threshold": {
+     "1": 0.33516459467013365,
+     "2": 0.33516459467013376,
+     "5": 0.6707565939233558
+    },
+    "missing_to_threshold": {
+     "1": 135.13446375729634,
+     "2": 135.1344637572963,
+     "5": 33.439690849877664
+    },
+    "event_missing_to_threshold": {
+     "1": 53.30235402658833,
+     "2": 52.33170325446473,
+     "5": 30.844256004049143
+    },
+    "hybrid_event_ratio": {
+     "1": 0.401488557362773,
+     "2": 0.401488557362773,
+     "5": 0.4061830119588349
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.3351569978313666,
+     "2": 0.33515699783136665,
+     "5": 0.526867701712235
+    },
+    "with_points": 2.0,
+    "linked_to_attack_parent": 2,
+    "cut_by_root": 0
+   },
+   "h1-m1": {
+    "processes": [
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "firefox.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "firefox.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "python.exe",
+      "parent": "cmd.exe",
+      "parent_attack": true,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 17.22578151592293
+      },
+      "fused": 17.22578151592293,
+      "lineage": 17.22578151592293
+     },
+     {
+      "image": "excel.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "plugin-container.exe",
+      "parent": "firefox.exe",
+      "parent_attack": true,
+      "resolved_parent": "firefox.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 0.0
+      },
+      "fused": 20.158290784009086,
+      "lineage": 20.158290784009086
+     },
+     {
+      "image": "audiodg.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "cmd.exe",
+      "parent": "plugin-container.exe",
+      "parent_attack": true,
+      "resolved_parent": "plugin-container.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 19.148051479778168,
+       "autoencoder": 0.0
+      },
+      "fused": 19.148051479778168,
+      "lineage": 39.30634226378726
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "payload.exe",
+      "parent": "cmd.exe",
+      "parent_attack": true,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 20.158290784009086,
+       "autoencoder": 27.995600450654557
+      },
+      "fused": 48.15389123466365,
+      "lineage": 87.4602334984509
+     },
+     {
+      "image": "payload.exe",
+      "parent": "payload.exe",
+      "parent_attack": true,
+      "resolved_parent": "payload.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 16.651157929197193,
+       "autoencoder": 29.958304257568596
+      },
+      "fused": 46.6094621867658,
+      "lineage": 134.0696956852167
+     }
+    ],
+    "peak": 134.0696956852167,
+    "peak_event": 48.15389123466365,
+    "peak_over_threshold": {
+     "1": 0.6595969525096089,
+     "2": 0.6595969525096091,
+     "5": 1.3200350283507898
+    },
+    "missing_to_threshold": {
+     "1": 69.19033329932228,
+     "2": 69.19033329932222,
+     "5": -32.504439608096405
+    },
+    "event_missing_to_threshold": {
+     "1": 40.90365300919599,
+     "2": 39.93300223707239,
+     "5": 18.445554986656802
+    },
+    "hybrid_event_ratio": {
+     "1": 0.5407079750294044,
+     "2": 0.5407079750294044,
+     "5": 0.5470435021397305
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.6596053716172513,
+     "2": 0.6596053716172514,
+     "5": 1.0368035150218957
+    },
+    "with_points": 5.0,
+    "linked_to_attack_parent": 6,
+    "cut_by_root": 0
+   }
+  }
+ },
+ "optc": {
+  "variant": "path/rule",
+  "thresholds": {
+   "1": 215.02647388088425,
+   "2": 214.65977534347604,
+   "5": 185.08224567576298
+  },
+  "event_thresholds": {
+   "1": 81.58092982572553,
+   "2": 81.52933421656488,
+   "5": 65.33054636541051
+  },
+  "hybrid_thresholds": {
+   "1": [
+    81.92199428111005,
+    219.16846703386562
+   ],
+   "2": [
+    81.58092982572553,
+    214.67983897807608
+   ],
+   "5": [
+    81.51791602974647,
+    211.4472116698361
+   ]
+  },
+  "units": {
+   "sc1@sysclient0355": {
+    "processes": [
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": false,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 99.43083019850599
+     }
+    ],
+    "peak": 99.43083019850599,
+    "peak_event": 0.0,
+    "peak_over_threshold": {
+     "1": 0.4624120388710208,
+     "2": 0.46320196711008016,
+     "5": 0.5372251121952252
+    },
+    "missing_to_threshold": {
+     "1": 115.59564368237827,
+     "2": 115.22894514497006,
+     "5": 85.65141547725699
+    },
+    "event_missing_to_threshold": {
+     "1": 81.58092982572553,
+     "2": 81.52933421656488,
+     "5": 65.33054636541051
+    },
+    "hybrid_event_ratio": {
+     "1": 0.0,
+     "2": 0.0,
+     "5": 0.0
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.45375250879976237,
+     "2": 0.46429092356778473,
+     "5": 0.47351411623701195
+    },
+    "with_points": 0.0,
+    "linked_to_attack_parent": 0,
+    "cut_by_root": 0
+   },
+   "sc1@sysclient0419": {
+    "processes": [
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": false,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 99.43083019850599
+     }
+    ],
+    "peak": 99.43083019850599,
+    "peak_event": 0.0,
+    "peak_over_threshold": {
+     "1": 0.4624120388710208,
+     "2": 0.46320196711008016,
+     "5": 0.5372251121952252
+    },
+    "missing_to_threshold": {
+     "1": 115.59564368237827,
+     "2": 115.22894514497006,
+     "5": 85.65141547725699
+    },
+    "event_missing_to_threshold": {
+     "1": 81.58092982572553,
+     "2": 81.52933421656488,
+     "5": 65.33054636541051
+    },
+    "hybrid_event_ratio": {
+     "1": 0.0,
+     "2": 0.0,
+     "5": 0.0
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.45375250879976237,
+     "2": 0.46429092356778473,
+     "5": 0.47351411623701195
+    },
+    "with_points": 0.0,
+    "linked_to_attack_parent": 0,
+    "cut_by_root": 0
+   },
+   "sc1@sysclient0462": {
+    "processes": [
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": false,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 99.43083019850599
+     }
+    ],
+    "peak": 99.43083019850599,
+    "peak_event": 0.0,
+    "peak_over_threshold": {
+     "1": 0.4624120388710208,
+     "2": 0.46320196711008016,
+     "5": 0.5372251121952252
+    },
+    "missing_to_threshold": {
+     "1": 115.59564368237827,
+     "2": 115.22894514497006,
+     "5": 85.65141547725699
+    },
+    "event_missing_to_threshold": {
+     "1": 81.58092982572553,
+     "2": 81.52933421656488,
+     "5": 65.33054636541051
+    },
+    "hybrid_event_ratio": {
+     "1": 0.0,
+     "2": 0.0,
+     "5": 0.0
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.45375250879976237,
+     "2": 0.46429092356778473,
+     "5": 0.47351411623701195
+    },
+    "with_points": 0.0,
+    "linked_to_attack_parent": 0,
+    "cut_by_root": 0
+   },
+   "sc2@sysclient0069": {
+    "processes": [
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": false,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 48.71694949948638
+     }
+    ],
+    "peak": 48.71694949948638,
+    "peak_event": 0.0,
+    "peak_over_threshold": {
+     "1": 0.22656256515871415,
+     "2": 0.22694959696820063,
+     "5": 0.2632178430816717
+    },
+    "missing_to_threshold": {
+     "1": 166.30952438139786,
+     "2": 165.94282584398965,
+     "5": 136.3652961762766
+    },
+    "event_missing_to_threshold": {
+     "1": 81.58092982572553,
+     "2": 81.52933421656488,
+     "5": 65.33054636541051
+    },
+    "hybrid_event_ratio": {
+     "1": 0.0,
+     "2": 0.0,
+     "5": 0.0
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.22239319620608772,
+     "2": 0.22781578361056112,
+     "5": 0.2325620515766325
+    },
+    "with_points": 0.0,
+    "linked_to_attack_parent": 0,
+    "cut_by_root": 0
+   },
+   "sc2@sysclient0203": {
+    "processes": [
+     {
+      "image": "powershell.exe",
+      "parent": "wmiprvse.exe",
+      "parent_attack": false,
+      "resolved_parent": "wmiprvse.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 21.460141149464103,
+       "autoencoder": 26.88000648837391
+      },
+      "fused": 48.340147637838,
+      "lineage": 48.340147637838
+     },
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 48.340147637838
+     }
+    ],
+    "peak": 48.340147637838,
+    "peak_event": 48.340147637838,
+    "peak_over_threshold": {
+     "1": 0.22481021413491828,
+     "2": 0.22519425244198252,
+     "5": 0.26118198134748627
+    },
+    "missing_to_threshold": {
+     "1": 166.68632624304627,
+     "2": 166.31962770563803,
+     "5": 136.74209803792496
+    },
+    "event_missing_to_threshold": {
+     "1": 33.24078218788753,
+     "2": 33.189186578726876,
+     "5": 16.99039872757251
+    },
+    "hybrid_event_ratio": {
+     "1": 0.5903167566683554,
+     "2": 0.5928265710101227,
+     "5": 0.5932856890111834
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.22068898029979897,
+     "2": 0.2261114952668303,
+     "5": 0.23085776323290164
+    },
+    "with_points": 1.0,
+    "linked_to_attack_parent": 1,
+    "cut_by_root": 0
+   },
+   "sc2@sysclient0358": {
+    "processes": [
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": false,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 48.340147637838
+     }
+    ],
+    "peak": 48.340147637838,
+    "peak_event": 0.0,
+    "peak_over_threshold": {
+     "1": 0.22481021413491828,
+     "2": 0.22519425244198252,
+     "5": 0.26118198134748627
+    },
+    "missing_to_threshold": {
+     "1": 166.68632624304627,
+     "2": 166.31962770563803,
+     "5": 136.74209803792496
+    },
+    "event_missing_to_threshold": {
+     "1": 81.58092982572553,
+     "2": 81.52933421656488,
+     "5": 65.33054636541051
+    },
+    "hybrid_event_ratio": {
+     "1": 0.0,
+     "2": 0.0,
+     "5": 0.0
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.22068898029979897,
+     "2": 0.2261114952668303,
+     "5": 0.23085776323290164
+    },
+    "with_points": 0.0,
+    "linked_to_attack_parent": 0,
+    "cut_by_root": 0
+   },
+   "sc3@sysclient0051": {
+    "processes": [
+     {
+      "image": "notepad++.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 20.428548895977485
+      },
+      "fused": 42.87388447828681,
+      "lineage": 42.87388447828681
+     },
+     {
+      "image": "gup.exe",
+      "parent": "notepad++.exe",
+      "parent_attack": true,
+      "resolved_parent": "notepad++.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 20.700702717330422
+      },
+      "fused": 43.14603829963975,
+      "lineage": 86.01992277792655
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "ckfgw.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 3.1210564477662626
+      },
+      "fused": 3.1210564477662626,
+      "lineage": 3.1210564477662626
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "ipconfig.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 25.896535279188914
+      },
+      "fused": 25.896535279188914,
+      "lineage": 25.896535279188914
+     },
+     {
+      "image": "cscript.exe",
+      "parent": "lsass.exe",
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 21.460141149464103,
+       "autoencoder": 26.437924491045106
+      },
+      "fused": 47.89806564050921,
+      "lineage": 80.25812763732245
+     },
+     {
+      "image": "conhost.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 80.25812763732245
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 0.0,
+       "autoencoder": 6.499043297214681
+      },
+      "fused": 56.499043297214676,
+      "lineage": 56.499043297214676
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.17018149412837
+      },
+      "fused": 27.17018149412837,
+      "lineage": 107.4283091314508
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 21.460141149464103,
+       "autoencoder": 18.30049695375763
+      },
+      "fused": 39.76063810322174,
+      "lineage": 39.76063810322174
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "net.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 21.401162034739038
+      },
+      "fused": 43.84649761704837,
+      "lineage": 43.84649761704837
+     },
+     {
+      "image": "net1.exe",
+      "parent": "net.exe",
+      "parent_attack": true,
+      "resolved_parent": "net.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 16.446062053825717
+      },
+      "fused": 38.891397636135046,
+      "lineage": 82.73789525318341
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 18.061335221902915
+      },
+      "fused": 18.061335221902915,
+      "lineage": 18.061335221902915
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "net.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 21.077877104680304
+      },
+      "fused": 21.077877104680304,
+      "lineage": 21.077877104680304
+     },
+     {
+      "image": "net1.exe",
+      "parent": "net.exe",
+      "parent_attack": true,
+      "resolved_parent": "net.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 16.266062265189362
+      },
+      "fused": 16.266062265189362,
+      "lineage": 37.343939369869666
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 0.0,
+       "autoencoder": 18.03584799719262
+      },
+      "fused": 68.03584799719262,
+      "lineage": 68.03584799719262
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "cmd.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "cmd.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "lsass.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 0.0,
+       "autoencoder": 17.97974839132111
+      },
+      "fused": 67.97974839132111,
+      "lineage": 67.97974839132111
+     },
+     {
+      "image": "conhost.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 0.0
+     },
+     {
+      "image": "net.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": null,
+      "cut_by_root": false,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 0.0,
+       "autoencoder": 21.403643985813027
+      },
+      "fused": 71.40364398581302,
+      "lineage": 71.40364398581302
+     },
+     {
+      "image": "net1.exe",
+      "parent": "net.exe",
+      "parent_attack": true,
+      "resolved_parent": "net.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 0.0,
+       "autoencoder": 15.920120548240755
+      },
+      "fused": 65.92012054824076,
+      "lineage": 137.32376453405377
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.30977999522124
+      },
+      "fused": 27.30977999522124,
+      "lineage": 107.56790763254371
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.381190857745345
+      },
+      "fused": 27.381190857745345,
+      "lineage": 107.6393184950678
+     },
+     {
+      "image": "biguwcmnsucig.exe",
+      "parent": "cscript.exe",
+      "parent_attack": true,
+      "resolved_parent": "cscript.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.404867437026006
+      },
+      "fused": 27.404867437026006,
+      "lineage": 107.66299507434846
+     }
+    ],
+    "peak": 137.32376453405377,
+    "peak_event": 71.40364398581302,
+    "peak_over_threshold": {
+     "1": 0.638636545796335,
+     "2": 0.6397275144554805,
+     "5": 0.7419607647003857
+    },
+    "missing_to_threshold": {
+     "1": 77.70270934683049,
+     "2": 77.33601080942228,
+     "5": 47.75848114170921
+    },
+    "event_missing_to_threshold": {
+     "1": 10.177285839912514,
+     "2": 10.125690230751857,
+     "5": -6.073097620402507
+    },
+    "hybrid_event_ratio": {
+     "1": 0.8716643750989734,
+     "2": 0.8753528324662048,
+     "5": 0.8760328248957894
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.6266262771885736,
+     "2": 0.6409762678018641,
+     "5": 0.6535349370810237
+    },
+    "with_points": 46.2,
+    "linked_to_attack_parent": 36,
+    "cut_by_root": 13
+   },
+   "sc3@sysclient0351": {
+    "processes": [
+     {
+      "image": "notepad++.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 20.384641952623834
+      },
+      "fused": 42.829977534933164,
+      "lineage": 42.829977534933164
+     },
+     {
+      "image": "gup.exe",
+      "parent": "notepad++.exe",
+      "parent_attack": true,
+      "resolved_parent": "notepad++.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 21.310172444383504
+      },
+      "fused": 43.75550802669284,
+      "lineage": 86.585485561626
+     },
+     {
+      "image": "ckfgw.exe",
+      "parent": "gup.exe",
+      "parent_attack": true,
+      "resolved_parent": "gup.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 21.460141149464103,
+       "autoencoder": 27.85683614377849
+      },
+      "fused": 49.3169772932426,
+      "lineage": 135.9024628548686
+     },
+     {
+      "image": "notepad++.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 19.12310085162091
+      },
+      "fused": 19.12310085162091,
+      "lineage": 19.12310085162091
+     },
+     {
+      "image": "gup.exe",
+      "parent": "notepad++.exe",
+      "parent_attack": true,
+      "resolved_parent": "notepad++.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 21.207375644445506
+      },
+      "fused": 21.207375644445506,
+      "lineage": 40.33047649606641
+     },
+     {
+      "image": "ckfgw.exe",
+      "parent": "gup.exe",
+      "parent_attack": true,
+      "resolved_parent": "gup.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 27.938372637262383
+      },
+      "fused": 27.938372637262383,
+      "lineage": 68.2688491333288
+     },
+     {
+      "image": "notepad++.exe",
+      "parent": null,
+      "parent_attack": false,
+      "resolved_parent": "explorer.exe",
+      "cut_by_root": true,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 19.146591015758027
+      },
+      "fused": 19.146591015758027,
+      "lineage": 19.146591015758027
+     },
+     {
+      "image": "gup.exe",
+      "parent": "notepad++.exe",
+      "parent_attack": true,
+      "resolved_parent": "notepad++.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 21.212966268772767
+      },
+      "fused": 21.212966268772767,
+      "lineage": 40.359557284530794
+     }
+    ],
+    "peak": 135.9024628548686,
+    "peak_event": 49.3169772932426,
+    "peak_over_threshold": {
+     "1": 0.6320266542163219,
+     "2": 0.6331063313441548,
+     "5": 0.7342814669157939
+    },
+    "missing_to_threshold": {
+     "1": 79.12401102601567,
+     "2": 78.75731248860745,
+     "5": 49.17978282089439
+    },
+    "event_missing_to_threshold": {
+     "1": 32.26395253248293,
+     "2": 32.212356923322275,
+     "5": 16.01356907216791
+    },
+    "hybrid_event_ratio": {
+     "1": 0.6021153123626741,
+     "2": 0.6046385756355669,
+     "5": 0.6051047222501273
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.6201098136387266,
+     "2": 0.6351213448470796,
+     "5": 0.6482628461755271
+    },
+    "with_points": 8.0,
+    "linked_to_attack_parent": 5,
+    "cut_by_root": 3
+   },
+   "sc1@sysclient0402": {
+    "processes": [
+     {
+      "image": "powershell.exe",
+      "parent": "wmiprvse.exe",
+      "parent_attack": false,
+      "resolved_parent": "wmiprvse.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 50.0,
+       "novelty": 21.460141149464103,
+       "autoencoder": 29.423386869360172
+      },
+      "fused": 99.715415099253,
+      "lineage": 99.715415099253
+     },
+     {
+      "image": "conhost.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 0.0
+      },
+      "fused": 0.0,
+      "lineage": 99.715415099253
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 22.44533558230933,
+       "autoencoder": 12.51981860833237
+      },
+      "fused": 34.9651541906417,
+      "lineage": 134.68056928989466
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 12.51981860833237
+      },
+      "fused": 12.51981860833237,
+      "lineage": 112.23523370758535
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 16.300554540307722
+      },
+      "fused": 16.300554540307722,
+      "lineage": 116.01596963956072
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 16.24803980369051
+      },
+      "fused": 16.24803980369051,
+      "lineage": 115.9634549029435
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.050802631718273
+      },
+      "fused": 13.050802631718273,
+      "lineage": 112.76621773097126
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 16.300554540307722
+      },
+      "fused": 16.300554540307722,
+      "lineage": 116.01596963956072
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 12.51981860833237
+      },
+      "fused": 12.51981860833237,
+      "lineage": 112.23523370758535
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 12.51981860833237
+      },
+      "fused": 12.51981860833237,
+      "lineage": 112.23523370758535
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 17.591874804330438
+      },
+      "fused": 17.591874804330438,
+      "lineage": 117.30728990358341
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 16.300554540307722
+      },
+      "fused": 16.300554540307722,
+      "lineage": 116.01596963956072
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 12.994581793564436
+      },
+      "fused": 12.994581793564436,
+      "lineage": 112.70999689281743
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.050802631718273
+      },
+      "fused": 13.050802631718273,
+      "lineage": 112.76621773097126
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     },
+     {
+      "image": "ping.exe",
+      "parent": "powershell.exe",
+      "parent_attack": true,
+      "resolved_parent": "powershell.exe",
+      "cut_by_root": false,
+      "points": {
+       "sigma": 0.0,
+       "novelty": 0.0,
+       "autoencoder": 13.086586298883935
+      },
+      "fused": 13.086586298883935,
+      "lineage": 112.80200139813694
+     }
+    ],
+    "peak": 134.68056928989466,
+    "peak_event": 99.715415099253,
+    "peak_over_threshold": {
+     "1": 0.626344128046773,
+     "2": 0.627414097841074,
+     "5": 0.7276795718474008
+    },
+    "missing_to_threshold": {
+     "1": 80.34590459098959,
+     "2": 79.97920605358138,
+     "5": 50.40167638586831
+    },
+    "event_missing_to_threshold": {
+     "1": -18.13448527352746,
+     "2": -18.186080882688117,
+     "5": -34.38486873384248
+    },
+    "hybrid_event_ratio": {
+     "1": 1.2172703664998017,
+     "2": 1.2223763789387405,
+     "5": 1.2233219484612476
+    },
+    "hybrid_lineage_ratio": {
+     "1": 0.6144985605407612,
+     "2": 0.6274076370827469,
+     "5": 0.6387010062979852
+    },
+    "with_points": 171.0,
+    "linked_to_attack_parent": 212,
+    "cut_by_root": 0
+   }
+  }
+ }
+}

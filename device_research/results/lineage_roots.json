@@ -1,0 +1,343 @@
+{
+ "link_coverage": {
+  "h1/attack": {
+   "guid": 0.07012910798122066,
+   "none": 0.9008215962441315,
+   "pid": 0.029049295774647887
+  },
+  "h1/calibrate": {
+   "guid": 0.013294797687861272,
+   "none": 0.0,
+   "pid": 0.9867052023121388
+  },
+  "h1/test_background": {
+   "guid": 0.006629318394024276,
+   "none": 0.0,
+   "pid": 0.9933706816059757
+  },
+  "h1/train": {
+   "guid": 0.02522896146535338,
+   "none": 0.006825643684119578,
+   "pid": 0.967945394850527
+  },
+  "h2/attack": {
+   "guid": 0.16459472899055197,
+   "none": 0.5266036797613127,
+   "pid": 0.3088015912481353
+  },
+  "h2/calibrate": {
+   "guid": 0.016017009213323885,
+   "none": 0.9839829907866762,
+   "pid": 0.0
+  },
+  "h2/test_background": {
+   "guid": 0.02060810810810811,
+   "none": 0.4402027027027027,
+   "pid": 0.5391891891891892
+  },
+  "h2/train": {
+   "guid": 0.025647451963241436,
+   "none": 0.9743525480367585,
+   "pid": 0.0
+  }
+ },
+ "attack_process_links": {
+  "guid": 80,
+  "none": 70,
+  "pid": 10
+ },
+ "train_processes": 23544,
+ "rule": {
+  "min_descendant_share": 0.05,
+  "min_distinct_child_images": 10
+ },
+ "rule_roots": [
+  "explorer.exe",
+  "repmgr.exe",
+  "services.exe",
+  "smss.exe",
+  "svchost.exe",
+  "wininit.exe"
+ ],
+ "configured_roots": [
+  "explorer.exe",
+  "repmgr.exe",
+  "services.exe",
+  "smss.exe",
+  "svchost.exe",
+  "wininit.exe"
+ ],
+ "matches_config": true,
+ "profile": [
+  {
+   "image": "smss.exe",
+   "processes": 3,
+   "children": 7,
+   "distinct_child_images": 5,
+   "descendant_share": 0.4878525314305131,
+   "max_descendants": 11486,
+   "with_parent_share": 0.6666666666666666
+  },
+  {
+   "image": "wininit.exe",
+   "processes": 1,
+   "children": 3,
+   "distinct_child_images": 3,
+   "descendant_share": 0.4756625891946993,
+   "max_descendants": 11199,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "services.exe",
+   "processes": 1,
+   "children": 168,
+   "distinct_child_images": 27,
+   "descendant_share": 0.4754926945293918,
+   "max_descendants": 11195,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "repmgr.exe",
+   "processes": 1,
+   "children": 10677,
+   "distinct_child_images": 4,
+   "descendant_share": 0.4534913353720693,
+   "max_descendants": 10677,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "svchost.exe",
+   "processes": 93,
+   "children": 236,
+   "distinct_child_images": 11,
+   "descendant_share": 0.011977573904179408,
+   "max_descendants": 129,
+   "with_parent_share": 0.5053763440860215
+  },
+  {
+   "image": "winlogon.exe",
+   "processes": 1,
+   "children": 2,
+   "distinct_child_images": 2,
+   "descendant_share": 0.007432891607203534,
+   "max_descendants": 175,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "userinit.exe",
+   "processes": 1,
+   "children": 1,
+   "distinct_child_images": 1,
+   "descendant_share": 0.007347944274549779,
+   "max_descendants": 173,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "explorer.exe",
+   "processes": 33,
+   "children": 68,
+   "distinct_child_images": 14,
+   "descendant_share": 0.007305470608222901,
+   "max_descendants": 172,
+   "with_parent_share": 0.5454545454545454
+  },
+  {
+   "image": "sublime_text.exe",
+   "processes": 11,
+   "children": 11,
+   "distinct_child_images": 2,
+   "descendant_share": 0.005818892286782195,
+   "max_descendants": 55,
+   "with_parent_share": 0.45454545454545453
+  },
+  {
+   "image": "plugin_host.exe",
+   "processes": 10,
+   "children": 63,
+   "distinct_child_images": 1,
+   "descendant_share": 0.005351681957186544,
+   "max_descendants": 54,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "cmd.exe",
+   "processes": 84,
+   "children": 85,
+   "distinct_child_images": 5,
+   "descendant_share": 0.004757050628610262,
+   "max_descendants": 10,
+   "with_parent_share": 0.8809523809523809
+  },
+  {
+   "image": "csrss.exe",
+   "processes": 2,
+   "children": 105,
+   "distinct_child_images": 1,
+   "descendant_share": 0.00445973496432212,
+   "max_descendants": 67,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "firefox.exe",
+   "processes": 64,
+   "children": 50,
+   "distinct_child_images": 4,
+   "descendant_share": 0.0036952089704383284,
+   "max_descendants": 39,
+   "with_parent_share": 0.859375
+  },
+  {
+   "image": "discordsetup.exe",
+   "processes": 3,
+   "children": 3,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0036952089704383284,
+   "max_descendants": 48,
+   "with_parent_share": 0.3333333333333333
+  },
+  {
+   "image": "update.exe",
+   "processes": 6,
+   "children": 11,
+   "distinct_child_images": 2,
+   "descendant_share": 0.0036952089704383284,
+   "max_descendants": 47,
+   "with_parent_share": 0.8333333333333334
+  },
+  {
+   "image": "discord.exe",
+   "processes": 50,
+   "children": 76,
+   "distinct_child_images": 5,
+   "descendant_share": 0.0032279986408426777,
+   "max_descendants": 34,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "taskeng.exe",
+   "processes": 70,
+   "children": 70,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0029731566428814137,
+   "max_descendants": 1,
+   "with_parent_share": 0.5
+  },
+  {
+   "image": "searchindexer.exe",
+   "processes": 1,
+   "children": 62,
+   "distinct_child_images": 2,
+   "descendant_share": 0.0026333673122663948,
+   "max_descendants": 62,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "msoxmled.exe",
+   "processes": 13,
+   "children": 11,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0010193679918450561,
+   "max_descendants": 3,
+   "with_parent_share": 0.3076923076923077
+  },
+  {
+   "image": "sdiagnhost.exe",
+   "processes": 2,
+   "children": 14,
+   "distinct_child_images": 3,
+   "descendant_share": 0.0009344206591913014,
+   "max_descendants": 11,
+   "with_parent_share": 0.5
+  },
+  {
+   "image": "tshark.exe",
+   "processes": 5,
+   "children": 15,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0006371049949031601,
+   "max_descendants": 3,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "iexplore.exe",
+   "processes": 24,
+   "children": 13,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0005521576622494053,
+   "max_descendants": 2,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "pip.exe",
+   "processes": 10,
+   "children": 10,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0005096839959225281,
+   "max_descendants": 3,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "csc.exe",
+   "processes": 8,
+   "children": 8,
+   "distinct_child_images": 1,
+   "descendant_share": 0.0003397893306150187,
+   "max_descendants": 1,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "winword.exe",
+   "processes": 9,
+   "children": 4,
+   "distinct_child_images": 2,
+   "descendant_share": 0.00029731566428814135,
+   "max_descendants": 2,
+   "with_parent_share": 0.3333333333333333
+  },
+  {
+   "image": "wsqmcons.exe",
+   "processes": 6,
+   "children": 6,
+   "distinct_child_images": 1,
+   "descendant_share": 0.00025484199796126404,
+   "max_descendants": 1,
+   "with_parent_share": 0.5
+  },
+  {
+   "image": "wmplayer.exe",
+   "processes": 2,
+   "children": 2,
+   "distinct_child_images": 2,
+   "descendant_share": 0.00021236833163438667,
+   "max_descendants": 5,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "setup_wm.exe",
+   "processes": 1,
+   "children": 3,
+   "distinct_child_images": 2,
+   "descendant_share": 0.00016989466530750936,
+   "max_descendants": 4,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "dw20.exe",
+   "processes": 4,
+   "children": 3,
+   "distinct_child_images": 1,
+   "descendant_share": 0.00012742099898063202,
+   "max_descendants": 1,
+   "with_parent_share": 1.0
+  },
+  {
+   "image": "sublime text build 3211 setup.exe",
+   "processes": 2,
+   "children": 2,
+   "distinct_child_images": 1,
+   "descendant_share": 0.00012742099898063202,
+   "max_descendants": 3,
+   "with_parent_share": 1.0
+  }
+ ]
+}

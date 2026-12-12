@@ -1,0 +1,150 @@
+{
+ "budget": 5,
+ "threshold": 91.10299400476731,
+ "captures": {
+  "h1-m1": {
+   "events": 1305,
+   "scored": 652,
+   "alerts_on_attack": 1,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 1,
+   "max_abs_diff": 0.0004293681594589316,
+   "share_within_1pt": 1.0
+  },
+  "h1-m2": {
+   "events": 588,
+   "scored": 292,
+   "alerts_on_attack": 1,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 1,
+   "max_abs_diff": 0.0004293681594589316,
+   "share_within_1pt": 1.0
+  },
+  "h1-m3": {
+   "events": 582,
+   "scored": 289,
+   "alerts_on_attack": 1,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 1,
+   "max_abs_diff": 0.0004293681594589316,
+   "share_within_1pt": 1.0
+  },
+  "h1-m4": {
+   "events": 548,
+   "scored": 275,
+   "alerts_on_attack": 2,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 2,
+   "max_abs_diff": 0.00042743452790716674,
+   "share_within_1pt": 1.0
+  },
+  "h1-m5": {
+   "events": 805,
+   "scored": 415,
+   "alerts_on_attack": 4,
+   "alerts_on_benign": 1,
+   "batch_alerts_on_attack": 4,
+   "max_abs_diff": 0.0004808479376379182,
+   "share_within_1pt": 1.0
+  },
+  "h1-m6": {
+   "events": 618,
+   "scored": 307,
+   "alerts_on_attack": 5,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 5,
+   "max_abs_diff": 0.0004486722634169382,
+   "share_within_1pt": 1.0
+  },
+  "h1-s1": {
+   "events": 453,
+   "scored": 223,
+   "alerts_on_attack": 1,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 1,
+   "max_abs_diff": 0.00042743452790716674,
+   "share_within_1pt": 1.0
+  },
+  "h1-s2": {
+   "events": 620,
+   "scored": 308,
+   "alerts_on_attack": 1,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 1,
+   "max_abs_diff": 0.0004293681594589316,
+   "share_within_1pt": 1.0
+  },
+  "h1-s3": {
+   "events": 661,
+   "scored": 329,
+   "alerts_on_attack": 5,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 5,
+   "max_abs_diff": 0.00042743452790716674,
+   "share_within_1pt": 1.0
+  },
+  "h1-s4": {
+   "events": 638,
+   "scored": 318,
+   "alerts_on_attack": 4,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 4,
+   "max_abs_diff": 0.00046250909824152586,
+   "share_within_1pt": 1.0
+  },
+  "h2-m1": {
+   "events": 806,
+   "scored": 430,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 3,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.0004787121570153374,
+   "share_within_1pt": 1.0
+  },
+  "h2-m2": {
+   "events": 968,
+   "scored": 497,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 2,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.00046250909824152586,
+   "share_within_1pt": 1.0
+  },
+  "h2-m3": {
+   "events": 483,
+   "scored": 239,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.0004878087046336077,
+   "share_within_1pt": 1.0
+  },
+  "h2-m4": {
+   "events": 579,
+   "scored": 286,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.0004878087046336077,
+   "share_within_1pt": 1.0
+  },
+  "h2-m5": {
+   "events": 556,
+   "scored": 275,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.0004878087046336077,
+   "share_within_1pt": 1.0
+  },
+  "h2-m6": {
+   "events": 575,
+   "scored": 284,
+   "alerts_on_attack": 0,
+   "alerts_on_benign": 0,
+   "batch_alerts_on_attack": 0,
+   "max_abs_diff": 0.0004878087046336077,
+   "share_within_1pt": 1.0
+  }
+ }
+}

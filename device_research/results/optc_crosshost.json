@@ -1,0 +1,539 @@
+{
+ "host_addresses": {
+  "sysclient0051": [
+   "10.20.3.231",
+   "10.50.0.151",
+   "142.20.56.52"
+  ],
+  "sysclient0201": [
+   "10.20.4.133",
+   "10.50.1.51",
+   "142.20.56.202"
+  ],
+  "sysclient0351": [
+   "10.20.5.35",
+   "10.50.1.201",
+   "142.20.57.96"
+  ],
+  "sysclient0402": [
+   "10.20.5.88",
+   "10.50.2.2",
+   "142.20.57.147"
+  ],
+  "sysclient0501": [
+   "10.20.5.191",
+   "10.50.2.101",
+   "142.20.57.246"
+  ]
+ },
+ "attack_flow_summary": [
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "direction": "outbound",
+   "remote_kind": "downloaded host sysclient0402",
+   "count": 1
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "direction": "outbound",
+   "remote_kind": "external",
+   "count": 1881
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "direction": "outbound",
+   "remote_kind": "other internal",
+   "count": 3
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0402",
+   "direction": "outbound",
+   "remote_kind": "external",
+   "count": 494
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0402",
+   "direction": "outbound",
+   "remote_kind": "other internal",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "inbound",
+   "remote_kind": "external",
+   "count": 678
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "inbound",
+   "remote_kind": "loopback",
+   "count": 6
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "outbound",
+   "remote_kind": "downloaded host sysclient0201",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "outbound",
+   "remote_kind": "downloaded host sysclient0402",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "outbound",
+   "remote_kind": "external",
+   "count": 747
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "outbound",
+   "remote_kind": "loopback",
+   "count": 4
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "direction": "outbound",
+   "remote_kind": "other internal",
+   "count": 425
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0051",
+   "direction": "outbound",
+   "remote_kind": "external",
+   "count": 123
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0351",
+   "direction": "outbound",
+   "remote_kind": "external",
+   "count": 17
+  }
+ ],
+ "top_ports": [
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "remote_kind": "external",
+   "dest_port": "80",
+   "count": 1881
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "None",
+   "count": 678
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "443",
+   "count": 609
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0402",
+   "remote_kind": "external",
+   "dest_port": "80",
+   "count": 494
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "135",
+   "count": 159
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "80",
+   "count": 126
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0051",
+   "remote_kind": "external",
+   "dest_port": "8080",
+   "count": 121
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "389",
+   "count": 94
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49724",
+   "count": 27
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49725",
+   "count": 25
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49722",
+   "count": 17
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49727",
+   "count": 17
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49723",
+   "count": 14
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49726",
+   "count": 13
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0351",
+   "remote_kind": "external",
+   "dest_port": "8080",
+   "count": 10
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0351",
+   "remote_kind": "external",
+   "dest_port": "80",
+   "count": 7
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49728",
+   "count": 6
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49721",
+   "count": 6
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49720",
+   "count": 5
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "8080",
+   "count": 5
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "3389",
+   "count": 4
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49730",
+   "count": 4
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49729",
+   "count": 4
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49154",
+   "count": 4
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "80",
+   "count": 3
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "remote_kind": "other internal",
+   "dest_port": "80",
+   "count": 3
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "9999",
+   "count": 3
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49670",
+   "count": 2
+  },
+  {
+   "scenario": "sc3",
+   "host": "sysclient0051",
+   "remote_kind": "external",
+   "dest_port": "80",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49719",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49184",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "external",
+   "dest_port": "53",
+   "count": 2
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "53",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49733",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49732",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49731",
+   "count": 1
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0201",
+   "remote_kind": "downloaded host sysclient0402",
+   "dest_port": "49666",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49718",
+   "count": 1
+  },
+  {
+   "scenario": "sc2",
+   "host": "sysclient0501",
+   "remote_kind": "other internal",
+   "dest_port": "49717",
+   "count": 1
+  },
+  {
+   "scenario": "sc1",
+   "host": "sysclient0402",
+   "remote_kind": "other internal",
+   "dest_port": "49665",
+   "count": 1
+  }
+ ],
+ "links": [
+  {
+   "scenario": "sc1",
+   "from_host": "sysclient0201",
+   "from_image": "\\Device\\HarddiskVolume1\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "to_host": "sysclient0402",
+   "labeled_near": 2,
+   "new_on_target": [
+    "TiWorker.exe",
+    "TrustedInstaller.exe",
+    "cmd.exe",
+    "conhost.exe",
+    "powershell.exe",
+    "taskhostw.exe"
+   ],
+   "dest_port": "49666",
+   "connections": 1,
+   "first": "2019-09-23 17:23:31.746999979",
+   "receiving_processes": 1,
+   "receiver_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\svchost.exe"
+   ],
+   "labeled_on_target": 0
+  },
+  {
+   "scenario": "sc2",
+   "from_host": "sysclient0501",
+   "from_image": "\\Device\\HarddiskVolume1\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "to_host": "sysclient0201",
+   "labeled_near": 0,
+   "new_on_target": [
+    "cmd.exe",
+    "conhost.exe"
+   ],
+   "dest_port": "135",
+   "connections": 1,
+   "first": "2019-09-24 15:09:39.632999897",
+   "receiving_processes": 1,
+   "receiver_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\svchost.exe"
+   ],
+   "labeled_on_target": 0
+  },
+  {
+   "scenario": "sc2",
+   "from_host": "sysclient0501",
+   "from_image": "\\Device\\HarddiskVolume1\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "to_host": "sysclient0201",
+   "labeled_near": 0,
+   "new_on_target": [
+    "cmd.exe",
+    "conhost.exe"
+   ],
+   "dest_port": "49726",
+   "connections": 1,
+   "first": "2019-09-24 15:09:39.635999918",
+   "receiving_processes": 1,
+   "receiver_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\services.exe"
+   ],
+   "labeled_on_target": 0
+  },
+  {
+   "scenario": "sc2",
+   "from_host": "sysclient0501",
+   "from_image": "\\Device\\HarddiskVolume1\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "to_host": "sysclient0402",
+   "labeled_near": 0,
+   "new_on_target": [
+    "AcroRd32.exe",
+    "PING.EXE",
+    "cmd.exe",
+    "conhost.exe",
+    "taskkill.exe"
+   ],
+   "dest_port": "135",
+   "connections": 1,
+   "first": "2019-09-24 15:11:00.671999931",
+   "receiving_processes": 1,
+   "receiver_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\svchost.exe"
+   ],
+   "labeled_on_target": 0
+  },
+  {
+   "scenario": "sc2",
+   "from_host": "sysclient0501",
+   "from_image": "\\Device\\HarddiskVolume1\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "to_host": "sysclient0402",
+   "labeled_near": 0,
+   "new_on_target": [
+    "AcroRd32.exe",
+    "PING.EXE",
+    "cmd.exe",
+    "conhost.exe",
+    "taskkill.exe"
+   ],
+   "dest_port": "49722",
+   "connections": 1,
+   "first": "2019-09-24 15:11:00.736999989",
+   "receiving_processes": 1,
+   "receiver_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\services.exe"
+   ],
+   "labeled_on_target": 0
+  }
+ ],
+ "lead_in": [
+  {
+   "to_host": "sysclient0402",
+   "from_host": "sysclient0201",
+   "dest_port": "135",
+   "connections": 4,
+   "receiver_image": "\\Device\\HarddiskVolume1\\Windows\\system32\\svchost.exe",
+   "seconds_before_first_label": 228.61899995803833,
+   "sender_images": [
+    "\\Device\\HarddiskVolume1\\Windows\\system32\\svchost.exe"
+   ],
+   "sender_labeled": false
+  }
+ ],
+ "labeled_hosts_downloaded": [
+  "sysclient0051",
+  "sysclient0201",
+  "sysclient0351",
+  "sysclient0402",
+  "sysclient0501"
+ ]
+}

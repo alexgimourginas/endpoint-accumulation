@@ -1,0 +1,168 @@
+# Research settings for the device layer paper (score/device, device_research/).
+# Dataset locations are relative to DATA_DIR from .env. Never put absolute paths here.
+
+atlasv2:
+  # Folders under DATA_DIR
+  extracted_dir: atlasv2/extracted/atlasv2
+  reapr_dir: reapr-ground-truth/atlasv2
+  cache_dir: atlasv2/cache
+
+  hosts: [h1, h2]
+
+  # Attack captures per host. Each file is a separate run from a restored VM snapshot.
+  attacks:
+    h1: [s1, s2, s3, s4, m1, m2, m3, m4, m5, m6]
+    h2: [m1, m2, m3, m4, m5, m6]
+
+  # Benign Sysmon exports are cumulative (each file contains the earlier ones).
+  # h1: benign-5 holds every benign day. h2: benign-5 starts Jul 17, so it is merged with benign-4.
+  benign_files:
+    h1: [5]
+    h2: [4, 5]
+
+  # Benign days for leave-one-day-out calibration (train on the others, count false alerts on the held-out
+  # day, pool). The detectors for test are refit on all of them.
+  lodo_days: ["2022-07-15", "2022-07-16", "2022-07-17"]
+
+  # Inclusive UTC dates. Attack captures are always test.
+  split:
+    train: ["2022-07-15", "2022-07-16"]
+    calibrate: ["2022-07-17", "2022-07-17"]
+    test: ["2022-07-18", "2022-07-19"]
+
+  # REAPr start time (from the Carbon Black GUID) vs Sysmon EID 1 time
+  start_match_tolerance_s: 5
+
+  # First malicious action per capture, for time to detect. Sysmon here has no network events, so it is
+  # the first Security WFP connection (5152/5156/5157) to attacker infrastructure named by the REAPr
+  # root-cause seeds and the ATLAS attack descriptions.
+  first_action:
+    # 0xevil.com: exploit page, Meterpreter handler and exfiltration server. Any port counts.
+    attacker_ips: ["10.193.66.115"]
+    # Other root-cause seeds count only on the lab network and only on their seeded port (portal.com:9997
+    # serves the phishing page to h2). Seeds outside it (Firefox and Google endpoints) are background
+    # that REAPr implicates by mistake, as its README notes.
+    lab_prefixes: ["10.193."]
+
+windows_apt:
+  # Folders and files under DATA_DIR
+  zip: windows-apt/windows-apt-2025.zip
+  extracted_dir: windows-apt/extracted
+  release_folder: "Windows-APT 2025 A Dataset for APT-Inspired Attack"
+  cache_dir: windows-apt/cache
+
+optc:
+  # Corrected DARPA OpTC (Majorczyk, Pilastre, Dijoud, CSET 2025), doi:10.57745/UXCWOC, CC BY 4.0.
+  # Labels: gitlab.inria.fr/fmajorcz/a_new_hope_for_darpa_optc, labelling/host/ground_truths
+  dir: optc
+  # Repository file id of each day's tar
+  day_files:
+    "2019-09-16": 713542
+    "2019-09-17": 713556
+    "2019-09-18": 713566
+    "2019-09-19": 713570
+    "2019-09-20": 713571
+    "2019-09-21": 713572
+    "2019-09-22": 713573
+    "2019-09-23": 713574
+    "2019-09-24": 713575
+    "2019-09-25": 713576
+  # Initial hosts of the three red-team scenarios (0201, 0501, 0051, as in Velox) plus the most active second
+  # host of scenarios 1 and 3. All five have benign days before their attack day (0501 from Sep 18 only).
+  # Used for every result up to device-v2-harden: [201, 402, 501, 51, 351].
+  # research-strengthen: the output of host_selection below (device_research/results/optc_hosts.md); 0501 fails it
+  # (no files on Sep 16-17).
+  hosts: [51, 69, 104, 170, 201, 203, 205, 255, 321, 351, 355, 358, 402, 419, 462]
+  # HOST SELECTION (research-strengthen). Pre-registered before listing, downloading or running anything.
+  # A host is used when all three hold:
+  #   1. it has at least one labeled malicious process: a row in labels_dir/ground_truth_corrected_sc{1,2,3}_updated.csv
+  #      (the per-process ground truth the loader already uses);
+  #   2. the corrected release has its host-day file on every train day (lodo_days, Sep 16-19), per index.csv;
+  #   3. and on every test day (Sep 20-25), per index.csv.
+  # The rule is applied to every labeled host, the five above included; a host that fails it is not used, even
+  # if it was before. `hosts` is then replaced by the rule's output (one later commit), and the results are rerun.
+  # Unchanged for the enlarged set: lineage_roots below (not re-derived), lodo_days, every detector setting and
+  # the lineage selection rule (config/device.yaml).
+  host_selection:
+    label_files: ground_truth_corrected_sc{scenario}_updated.csv
+    scenarios: [1, 2, 3]
+    test_days: ["2019-09-20", "2019-09-21", "2019-09-22", "2019-09-23", "2019-09-24", "2019-09-25"]
+  # Ground truth from the GitLab clone under dir/labels
+  labels_dir: labels/labelling/host/ground_truths
+  # Ground-truth start times are rounded to the second; a process create within this many seconds matches
+  label_tolerance_s: 2
+  # Per-process action counts (file, flow, registry, module, ...) over this long after creation feed the
+  # autoencoder. The process is still scored at its creation time, so these features look ahead by up to this.
+  feature_window_s: 60
+  # UTC dates. Leave-one-day-out calibration over the train days; test is every later day (attacks Sep 23-25).
+  lodo_days: ["2019-09-16", "2019-09-17", "2019-09-18", "2019-09-19"]
+  # Per-process action counts enter the autoencoder as log(1 + n) / log(1 + count_cap), clipped at 1
+  count_cap: 1000
+  # OpTC hosts sit on 142.20.0.0/16 (enterprise network, domain controller) and on 10.x
+  internal_prefixes: ["142.20.", "10."]
+  # Lineage roots for OpTC (Windows 10), picked on the OpTC train days with the ATLASv2 rule
+  # (device_research/results/optc_profile.md). cmd.exe, python.exe and mantra.exe qualify because OpTC's benign user
+  # emulation (mantra) launches its work through python and cmd; making them roots also cuts cmd -> powershell
+  # links in the attacks.
+  lineage_roots: [cmd.exe, csrss.exe, explorer.exe, mantra.exe, python.exe, services.exe, svchost.exe, wininit.exe]
+
+experiments:
+  v1_on_atlasv2:
+    # Events are scored in time chunks of this length, each with the v1 window of lookback
+    # in front of it, so results match one pass over the whole stream.
+    chunk_seconds: 3600
+    # Tiers counted as flagged, from v1's own severity labels
+    medium_plus: [MEDIUM, HIGH, CRITICAL]
+    high_plus: [HIGH, CRITICAL]
+    # Days in a week, for false alerts per host per week
+    days_per_week: 7
+  v2_evidence_1x:
+    days_per_week: 7
+    top_benign_rules: 10
+  score_sensitivity:
+    days_per_week: 7
+    fusion: additive
+    # Observable attack process creations closer than this to the previous one form one step (a burst)
+    step_merge_s: 60
+    # Inter-step gaps, from the end of one step to the start of the next. "original" keeps the capture's own.
+    gaps_s: [original, 60, 600, 3600, 21600]
+    # Attack steps go into the host's benign test stream on this date, at the attack's original UTC time of day
+    anchor_date: "2022-07-18"
+    # The benign test stream is repeated with this period when a stretched attack runs past its end,
+    # which keeps the time of day of the benign background
+    tile_period_s: 172800
+    # Attacker-side ablations: zero one evidence source on the attack steps only (thresholds unchanged)
+    ablations: [none, sigma, novelty, autoencoder]
+    # single: every step on the original host. split: steps alternate between h1 and h2, original host first.
+    spreads: [single, split]
+  optc_eval:
+    fusion: additive
+    # Labeled processes closer than this to the previous one form one step. 300 s (not 60 as on ATLASv2) keeps
+    # sc3 on 0051 at 2 steps instead of 30, so 24 h gaps fit in the ~5 days of real test background
+    step_merge_s: 300
+    gaps_s: [original, 60, 600, 3600, 21600, 86400]
+    # First test day (UTC); steps are placed from here at the attack's original time of day
+    anchor_date: "2019-09-20"
+    ablations: [none, sigma, novelty, autoencoder]
+  # FRAGMENTATION ADVERSARY (research-strengthen, pre-registered). Score level only: evidence, timing and logs are
+  # unchanged; only lineage links are cut. Each attack unit's labeled processes are grouped into steps as in the
+  # sensitivity runs (step_merge_s of the dataset: ATLASv2 60 s, OpTC 300 s), and the time-ordered steps are split
+  # into k contiguous pieces of as equal size as possible (numpy array_split), k = 1 .. the unit's number of steps.
+  # Piece 1 keeps its links. In pieces 2..k every parent link (local and cross-host) from a process of the piece to
+  # a process outside it is removed, as if the piece's first processes were started by an OS root (scheduled task,
+  # service or WMI). A unit with fewer steps than k stays at its maximum (one piece per step).
+  fragmentation:
+    # recorded (1x) timing, unmasked detections, mean over the 5 seeds; thresholds unchanged (benign data is not
+    # touched); every detector of the results tables; both datasets
+    timing: 1x
+    budgets: [1, 2, 5]
+  # How conspicuous such launches are on real data: processes whose resolved parent (the raw lineage link, before
+  # any root cut) is the Task Scheduler host, services.exe or wmiprvse.exe. For each source, the share of these
+  # processes with points > 0 (autoencoder: mean over the 5 seeds), benign vs labeled attack, per dataset and per
+  # parent type. Benign = every unlabeled process (calibration days and test background).
+  launch_conspicuousness:
+    # Task Scheduler host: taskeng.exe, or svchost.exe whose own command line contains "Schedule" (case-insensitive)
+    task_scheduler_images: [taskeng.exe]
+    task_scheduler_svchost_marker: schedule
+    other_parents: [services.exe, wmiprvse.exe]
+

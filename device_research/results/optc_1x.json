@@ -1,0 +1,1508 @@
+{
+ "setup": {
+  "seeds": 5,
+  "units": {
+   "sc1@sysclient0201": 216,
+   "sc1@sysclient0402": 213,
+   "sc2@sysclient0501": 64,
+   "sc3@sysclient0051": 54,
+   "sc3@sysclient0351": 8
+  },
+  "budgets": [
+   1,
+   2,
+   5
+  ],
+  "hosts": [
+   "sysclient0051",
+   "sysclient0201",
+   "sysclient0351",
+   "sysclient0402",
+   "sysclient0501"
+  ],
+  "accumulators": [
+   "none",
+   "v1_600s",
+   "fixed_600s",
+   "fixed_3600s",
+   "fixed_86400s",
+   "cusum",
+   "multiscale",
+   "lineage",
+   "lineage_tree"
+  ],
+  "gaps_s": [
+   "original",
+   60,
+   600,
+   3600,
+   21600,
+   86400
+  ],
+  "ablations": [
+   "none",
+   "sigma",
+   "novelty",
+   "autoencoder"
+  ],
+  "step_merge_s": 300,
+  "anchor_date": "2019-09-20",
+  "dropped_steps": {
+   "sc1@sysclient0201/original": 0,
+   "sc1@sysclient0201/60": 0,
+   "sc1@sysclient0201/600": 0,
+   "sc1@sysclient0201/3600": 0,
+   "sc1@sysclient0201/21600": 0,
+   "sc1@sysclient0201/86400": 0,
+   "sc1@sysclient0402/original": 0,
+   "sc1@sysclient0402/60": 0,
+   "sc1@sysclient0402/600": 0,
+   "sc1@sysclient0402/3600": 0,
+   "sc1@sysclient0402/21600": 0,
+   "sc1@sysclient0402/86400": 0,
+   "sc2@sysclient0501/original": 0,
+   "sc2@sysclient0501/60": 0,
+   "sc2@sysclient0501/600": 0,
+   "sc2@sysclient0501/3600": 0,
+   "sc2@sysclient0501/21600": 0,
+   "sc2@sysclient0501/86400": 4,
+   "sc3@sysclient0051/original": 0,
+   "sc3@sysclient0051/60": 0,
+   "sc3@sysclient0051/600": 0,
+   "sc3@sysclient0051/3600": 0,
+   "sc3@sysclient0051/21600": 0,
+   "sc3@sysclient0051/86400": 0,
+   "sc3@sysclient0351/original": 0,
+   "sc3@sysclient0351/60": 0,
+   "sc3@sysclient0351/600": 0,
+   "sc3@sysclient0351/3600": 0,
+   "sc3@sysclient0351/21600": 0,
+   "sc3@sysclient0351/86400": 0
+  },
+  "thresholds": {
+   "none/1": 85.86686557374678,
+   "none/2": 75.96379435541039,
+   "none/5": 68.05763971245808,
+   "v1_600s/1": 98.1594419231852,
+   "v1_600s/2": 90.68612061939187,
+   "v1_600s/5": 81.98710170360887,
+   "fixed_600s/1": 2154.7366315955924,
+   "fixed_600s/2": 1701.986117923844,
+   "fixed_600s/5": 778.0995929551444,
+   "fixed_3600s/1": 2862.1374550207793,
+   "fixed_3600s/2": 1764.8198689061762,
+   "fixed_3600s/5": 964.4886912792477,
+   "fixed_86400s/1": 5867.50751339149,
+   "fixed_86400s/2": 4141.028291803813,
+   "fixed_86400s/5": 1402.7767341988765,
+   "cusum/1": 5534.56778611952,
+   "cusum/2": 5496.579047058702,
+   "cusum/5": 576.9105953904606,
+   "multiscale/1": 4.764460087566784,
+   "multiscale/2": 4.144385978543271,
+   "multiscale/5": 2.620374851055902,
+   "lineage/1": 234.22930604248094,
+   "lineage/2": 228.68126440768054,
+   "lineage/5": 222.82300810549177,
+   "lineage_tree/1": 299.4605873759327,
+   "lineage_tree/2": 291.08540999093003,
+   "lineage_tree/5": 290.36283243389965
+  }
+ },
+ "false_alerts": {
+  "none/1/sysclient0051": 1.21182788497548,
+  "none/2/sysclient0051": 2.908386923941152,
+  "none/5/sysclient0051": 3.877849231921536,
+  "v1_600s/1/sysclient0051": 2.1812901929558643,
+  "v1_600s/2/sysclient0051": 2.6660213469460556,
+  "v1_600s/5/sysclient0051": 2.9083869239411517,
+  "fixed_600s/1/sysclient0051": 0.0,
+  "fixed_600s/2/sysclient0051": 0.0,
+  "fixed_600s/5/sysclient0051": 1.21182788497548,
+  "fixed_3600s/1/sysclient0051": 0.0,
+  "fixed_3600s/2/sysclient0051": 0.484731153990192,
+  "fixed_3600s/5/sysclient0051": 1.938924615960768,
+  "fixed_86400s/1/sysclient0051": 0.0,
+  "fixed_86400s/2/sysclient0051": 0.0,
+  "fixed_86400s/5/sysclient0051": 6.543870578867592,
+  "cusum/1/sysclient0051": 0.0,
+  "cusum/2/sysclient0051": 0.0,
+  "cusum/5/sysclient0051": 3.3931180779313435,
+  "multiscale/1/sysclient0051": 0.0,
+  "multiscale/2/sysclient0051": 0.0,
+  "multiscale/5/sysclient0051": 0.0,
+  "lineage/1/sysclient0051": 0.0,
+  "lineage/2/sysclient0051": 0.0,
+  "lineage/5/sysclient0051": 0.0,
+  "lineage_tree/1/sysclient0051": 4.6049459629068235,
+  "lineage_tree/2/sysclient0051": 4.6049459629068235,
+  "lineage_tree/5/sysclient0051": 4.84731153990192,
+  "allow_name/0/sysclient0051": 14.54193461970576,
+  "allow_pair/0/sysclient0051": 75.13332886847974,
+  "none/1/sysclient0201": 0.7271550047014657,
+  "none/2/sysclient0201": 1.6966950109700865,
+  "none/5/sysclient0201": 3.1510050203730176,
+  "v1_600s/1/sysclient0201": 0.9695400062686209,
+  "v1_600s/2/sysclient0201": 1.4543100094029313,
+  "v1_600s/5/sysclient0201": 2.9086200188058626,
+  "fixed_600s/1/sysclient0201": 0.0,
+  "fixed_600s/2/sysclient0201": 0.0,
+  "fixed_600s/5/sysclient0201": 0.7271550047014657,
+  "fixed_3600s/1/sysclient0201": 0.0,
+  "fixed_3600s/2/sysclient0201": 0.0,
+  "fixed_3600s/5/sysclient0201": 0.48477000313431046,
+  "fixed_86400s/1/sysclient0201": 0.0,
+  "fixed_86400s/2/sysclient0201": 0.0,
+  "fixed_86400s/5/sysclient0201": 8.725860056417588,
+  "cusum/1/sysclient0201": 0.0,
+  "cusum/2/sysclient0201": 0.0,
+  "cusum/5/sysclient0201": 0.7271550047014657,
+  "multiscale/1/sysclient0201": 0.0,
+  "multiscale/2/sysclient0201": 0.0,
+  "multiscale/5/sysclient0201": 0.48477000313431046,
+  "lineage/1/sysclient0201": 0.0,
+  "lineage/2/sysclient0201": 0.0,
+  "lineage/5/sysclient0201": 0.0,
+  "lineage_tree/1/sysclient0201": 3.8781600250744837,
+  "lineage_tree/2/sysclient0201": 3.8781600250744837,
+  "lineage_tree/5/sysclient0201": 3.8781600250744837,
+  "allow_name/0/sysclient0201": 10.907325070521985,
+  "allow_pair/0/sysclient0201": 65.44395042313191,
+  "none/1/sysclient0351": 0.0,
+  "none/2/sysclient0351": 0.2423651059407667,
+  "none/5/sysclient0351": 0.9694604237630668,
+  "v1_600s/1/sysclient0351": 0.0,
+  "v1_600s/2/sysclient0351": 0.0,
+  "v1_600s/5/sysclient0351": 0.0,
+  "fixed_600s/1/sysclient0351": 0.0,
+  "fixed_600s/2/sysclient0351": 0.0,
+  "fixed_600s/5/sysclient0351": 0.0,
+  "fixed_3600s/1/sysclient0351": 0.0,
+  "fixed_3600s/2/sysclient0351": 0.0,
+  "fixed_3600s/5/sysclient0351": 0.2423651059407667,
+  "fixed_86400s/1/sysclient0351": 0.0,
+  "fixed_86400s/2/sysclient0351": 0.0,
+  "fixed_86400s/5/sysclient0351": 7.028588072282235,
+  "cusum/1/sysclient0351": 0.0,
+  "cusum/2/sysclient0351": 0.0,
+  "cusum/5/sysclient0351": 1.696555741585367,
+  "multiscale/1/sysclient0351": 0.0,
+  "multiscale/2/sysclient0351": 0.0,
+  "multiscale/5/sysclient0351": 0.0,
+  "lineage/1/sysclient0351": 0.2423651059407667,
+  "lineage/2/sysclient0351": 0.2423651059407667,
+  "lineage/5/sysclient0351": 0.2423651059407667,
+  "lineage_tree/1/sysclient0351": 4.604937012874569,
+  "lineage_tree/2/sysclient0351": 4.604937012874569,
+  "lineage_tree/5/sysclient0351": 4.604937012874569,
+  "allow_name/0/sysclient0351": 9.694604237630669,
+  "allow_pair/0/sysclient0351": 63.014927544599345,
+  "none/1/sysclient0402": 0.0,
+  "none/2/sysclient0402": 0.4847299613007793,
+  "none/5/sysclient0402": 0.9694599226015586,
+  "v1_600s/1/sysclient0402": 0.0,
+  "v1_600s/2/sysclient0402": 0.0,
+  "v1_600s/5/sysclient0402": 0.0,
+  "fixed_600s/1/sysclient0402": 0.0,
+  "fixed_600s/2/sysclient0402": 0.0,
+  "fixed_600s/5/sysclient0402": 0.4847299613007793,
+  "fixed_3600s/1/sysclient0402": 0.0,
+  "fixed_3600s/2/sysclient0402": 0.0,
+  "fixed_3600s/5/sysclient0402": 0.4847299613007793,
+  "fixed_86400s/1/sysclient0402": 0.4847299613007793,
+  "fixed_86400s/2/sysclient0402": 7.513314400162078,
+  "fixed_86400s/5/sysclient0402": 1.6965548645527275,
+  "cusum/1/sysclient0402": 0.0,
+  "cusum/2/sysclient0402": 0.0,
+  "cusum/5/sysclient0402": 3.1507447484550655,
+  "multiscale/1/sysclient0402": 1.2118249032519481,
+  "multiscale/2/sysclient0402": 1.2118249032519481,
+  "multiscale/5/sysclient0402": 1.4541898839023377,
+  "lineage/1/sysclient0402": 0.0,
+  "lineage/2/sysclient0402": 0.0,
+  "lineage/5/sysclient0402": 0.0,
+  "lineage_tree/1/sysclient0402": 24.96359300699013,
+  "lineage_tree/2/sysclient0402": 24.96359300699013,
+  "lineage_tree/5/sysclient0402": 24.96359300699013,
+  "allow_name/0/sysclient0402": 1.2118249032519481,
+  "allow_pair/0/sysclient0402": 81.19226851788054,
+  "none/1/sysclient0501": 0.9694628557641712,
+  "none/2/sysclient0501": 2.181291425469385,
+  "none/5/sysclient0501": 2.6660228533514707,
+  "v1_600s/1/sysclient0501": 1.211828569705214,
+  "v1_600s/2/sysclient0501": 1.6965599975872994,
+  "v1_600s/5/sysclient0501": 1.9389257115283425,
+  "fixed_600s/1/sysclient0501": 0.0,
+  "fixed_600s/2/sysclient0501": 0.0,
+  "fixed_600s/5/sysclient0501": 2.423657139410428,
+  "fixed_3600s/1/sysclient0501": 0.0,
+  "fixed_3600s/2/sysclient0501": 1.211828569705214,
+  "fixed_3600s/5/sysclient0501": 2.666022853351471,
+  "fixed_86400s/1/sysclient0501": 2.4236571394104276,
+  "fixed_86400s/2/sysclient0501": 1.6965599975872998,
+  "fixed_86400s/5/sysclient0501": 6.301508562467113,
+  "cusum/1/sysclient0501": 0.0,
+  "cusum/2/sysclient0501": 0.0,
+  "cusum/5/sysclient0501": 1.6965599975872998,
+  "multiscale/1/sysclient0501": 0.4847314278820856,
+  "multiscale/2/sysclient0501": 0.4847314278820856,
+  "multiscale/5/sysclient0501": 1.6965599975872994,
+  "lineage/1/sysclient0501": 0.0,
+  "lineage/2/sysclient0501": 0.0,
+  "lineage/5/sysclient0501": 0.2423657139410428,
+  "lineage_tree/1/sysclient0501": 7.270971418231284,
+  "lineage_tree/2/sysclient0501": 7.270971418231284,
+  "lineage_tree/5/sysclient0501": 7.270971418231284,
+  "allow_name/0/sysclient0501": 15.75377140616778,
+  "allow_pair/0/sysclient0501": 73.92154275201804
+ },
+ "x1": {
+  "none/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 1.9220766671498617
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 100.91480999867122
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 100.91480999867122
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "none/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 1.1445500008265177
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 5.096726665496827
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 39.07306666771571
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 5.096726665496827
+    },
+    "sc3": {
+     "rate": 0.4,
+     "ttd_min": 39.07306666771571
+    }
+   }
+  },
+  "none/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.030950001875559487
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 39.07282333453497
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 39.07282333453497
+    }
+   }
+  },
+  "v1_600s/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 1.8869500001271566
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 74.41341333230336
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 74.41341333230336
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "v1_600s/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.7733500011761982
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 11.082143332163493
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 39.07306666771571
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 11.082143332163493
+    },
+    "sc3": {
+     "rate": 0.4,
+     "ttd_min": 39.07306666771571
+    }
+   }
+  },
+  "v1_600s/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.030950001875559487
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 39.071386667887374
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 39.071386667887374
+    }
+   }
+  },
+  "fixed_600s/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.30517777734332
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.977429167429606
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.977429167429606
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "fixed_600s/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.26704444487889
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.9548666675885515
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.9548666675885515
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "fixed_600s/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.187861111429
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.882491667071978
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 168.96270000139873
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 39.07322666803996
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.882491667071978
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 168.96270000139873
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 39.07322666803996
+    }
+   }
+  },
+  "fixed_3600s/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.36640000078413
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 6.014800000190735
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 6.014800000190735
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "fixed_3600s/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.26339444451861
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.951916666825612
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 183.49256666501364
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 48.168291668097176
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.951916666825612
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 183.49256666501364
+    },
+    "sc3": {
+     "rate": 0.8,
+     "ttd_min": 48.168291668097176
+    }
+   }
+  },
+  "fixed_3600s/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.19962222178778
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.889279166857402
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 26.985293332735697
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 38.597600001494094
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.889279166857402
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 26.985293332735697
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 38.597600001494094
+    }
+   }
+  },
+  "fixed_86400s/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 111.4432833313942
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.9555833329757055
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 1406.0567666649818
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.9555833329757055
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 1406.0567666649818
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "fixed_86400s/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.32212222284741
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.6,
+     "ttd_min": 2.358633333047231
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 179.19796000003814
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 2.358633333047231
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 179.19796000003814
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "fixed_86400s/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 0.8,
+     "ttd_min": 0.3884966667493185
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.2,
+     "ttd_min": 13.489446665445964
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.4,
+     "ttd_min": 7.7524133332570395
+    },
+    "sc3@sysclient0351": {
+     "rate": 1.0,
+     "masked": 0.6,
+     "ttd_min": 1.302320000330607
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 13.489446665445964
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 1.302320000330607
+    }
+   }
+  },
+  "cusum/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "cusum/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "cusum/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 38.36617777877384
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.877616667747498
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.025506664911905928
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 17.364253334204356
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 4.209372223748101
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.877616667747498
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 0.025506664911905928
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 4.209372223748101
+    }
+   }
+  },
+  "multiscale/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.25524999962913
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.2,
+     "ttd_min": 4.450041667620341
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 4.450041667620341
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "multiscale/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.24989999930064
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.2,
+     "ttd_min": 4.44524583419164
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 4.44524583419164
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "multiscale/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.6,
+     "masked": 0.0,
+     "ttd_min": 111.18826666673024
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.2,
+     "ttd_min": 4.413708333174387
+    },
+    "sc2@sysclient0501": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.2,
+     "masked": 0.0,
+     "ttd_min": 39.07333333492279
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 4.413708333174387
+    },
+    "sc2": {
+     "rate": 0.0,
+     "ttd_min": null
+    },
+    "sc3": {
+     "rate": 0.2,
+     "ttd_min": 39.07333333492279
+    }
+   }
+  },
+  "lineage/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 94.25099999904633
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.4,
+     "ttd_min": 94.25099999904633
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "lineage/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 94.25099999904633
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.4,
+     "ttd_min": 94.25099999904633
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "lineage/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.4,
+     "masked": 0.0,
+     "ttd_min": 48.112883333365126
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3@sysclient0051": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.4,
+     "ttd_min": 48.112883333365126
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 18.525913332303368
+    },
+    "sc3": {
+     "rate": 0.0,
+     "ttd_min": null
+    }
+   }
+  },
+  "lineage_tree/1": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 111.17244166533152
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.859804166356723
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 33.608596665859224
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 27.204456667105358
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.859804166356723
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 33.608596665859224
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 27.204456667105358
+    }
+   }
+  },
+  "lineage_tree/2": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 83.80382499893507
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.8591125001509985
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 28.587423332532246
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 26.98713000059128
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.8591125001509985
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 28.587423332532246
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 26.98713000059128
+    }
+   }
+  },
+  "lineage_tree/5": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 83.80382499893507
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.8,
+     "masked": 0.0,
+     "ttd_min": 5.8591125001509985
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 28.587423332532246
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 26.98713000059128
+    },
+    "sc3@sysclient0351": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 0.8,
+     "ttd_min": 5.8591125001509985
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 28.587423332532246
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 26.98713000059128
+    }
+   }
+  },
+  "allow_name/0": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 1.0,
+     "ttd_min": 1.8869500001271566
+    },
+    "sc1@sysclient0402": {
+     "rate": 0.0,
+     "masked": 0.0,
+     "ttd_min": null
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 33.589433332284294
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.0
+    },
+    "sc3@sysclient0351": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.0
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 1.8869500001271566
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 33.589433332284294
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 0.0
+    }
+   }
+  },
+  "allow_pair/0": {
+   "units": {
+    "sc1@sysclient0201": {
+     "rate": 1.0,
+     "masked": 1.0,
+     "ttd_min": 1.8869500001271566
+    },
+    "sc1@sysclient0402": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2@sysclient0501": {
+     "rate": 1.0,
+     "masked": 1.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3@sysclient0051": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.0
+    },
+    "sc3@sysclient0351": {
+     "rate": 1.0,
+     "masked": 0.0,
+     "ttd_min": 0.0
+    }
+   },
+   "scenarios": {
+    "sc1": {
+     "rate": 1.0,
+     "ttd_min": 0.012999999523162841
+    },
+    "sc2": {
+     "rate": 1.0,
+     "ttd_min": 0.016466665267944335
+    },
+    "sc3": {
+     "rate": 1.0,
+     "ttd_min": 0.0
+    }
+   }
+  }
+ }
+}

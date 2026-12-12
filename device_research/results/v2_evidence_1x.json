@@ -1,0 +1,1535 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "layer2_thresholds": [
+  4.167710809269927e-05,
+  3.369265228684526e-05,
+  3.2456284679938594e-05,
+  2.6760995751828887e-05,
+  3.054834905924553e-05
+ ],
+ "spans_days": {
+  "h1": 1.5422446550462963,
+  "h2": 1.6675176868865742
+ },
+ "captures": [
+  "h1-s1",
+  "h1-s2",
+  "h1-s3",
+  "h1-s4",
+  "h1-m1",
+  "h1-m2",
+  "h1-m3",
+  "h1-m4",
+  "h1-m5",
+  "h1-m6",
+  "h2-m1",
+  "h2-m2",
+  "h2-m3",
+  "h2-m4",
+  "h2-m5",
+  "h2-m6"
+ ],
+ "process_counts": {
+  "attack/attack": 160,
+  "attack/benign": 5457,
+  "attack/unobservable": 7,
+  "test_background/benign": 22566
+ },
+ "sigma": {
+  "commit": "05d1031f537e830b76da53bae2400c5814c89165",
+  "summary": {
+   "rules_in_folder": 1193,
+   "rules_evaluated": 1192,
+   "skipped": {
+    "query: no such column": 1
+   },
+   "rules_fired": 25
+  },
+  "fired": [
+   {
+    "id": "ba1f7802-adc7-48b4-9ecb-81e227fddfd5",
+    "title": "Potential Network Sniffing Activity Using Network Tools",
+    "level": "medium",
+    "train": 5,
+    "calibrate": 2,
+    "test_background": 3,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 17,
+    "benign_total": 10
+   },
+   {
+    "id": "de587dce-915e-4218-aac4-835ca6af6f70",
+    "title": "Potential Persistence Attempt Via Run Keys Using Reg.EXE",
+    "level": "medium",
+    "train": 4,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 5
+   },
+   {
+    "id": "24357373-078f-44ed-9ac4-6d334a668a11",
+    "title": "Direct Autorun Keys Modification",
+    "level": "medium",
+    "train": 4,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 5
+   },
+   {
+    "id": "2a072a96-a086-49fa-bcb5-15cc5a619093",
+    "title": "Start Windows Service Via Net.EXE",
+    "level": "low",
+    "train": 2,
+    "calibrate": 0,
+    "test_background": 2,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 8,
+    "benign_total": 4
+   },
+   {
+    "id": "970007b7-ce32-49d0-a4a4-fbef016950bd",
+    "title": "Potential Configuration And Service Reconnaissance Via Reg.EXE",
+    "level": "medium",
+    "train": 2,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 3
+   },
+   {
+    "id": "a96970af-f126-420d-90e1-d37bf25e50e1",
+    "title": "Use Short Name Path in Image",
+    "level": "medium",
+    "train": 3,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 3
+   },
+   {
+    "id": "16905e21-66ee-42fe-b256-1318ada2d770",
+    "title": "Start of NT Virtual DOS Machine",
+    "level": "medium",
+    "train": 1,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 1
+   },
+   {
+    "id": "1193d960-2369-499f-a158-7b50a31df682",
+    "title": "Potential Suspicious Browser Launch From Document Reader Process",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 1
+   },
+   {
+    "id": "03cc0c25-389f-4bf8-b48d-11878079f1ca",
+    "title": "Suspicious MSHTA Child Process",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "438025f9-5856-4663-83f7-52f878a70a50",
+    "title": "Suspicious Microsoft Office Child Process",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 4,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "fdb62a13-9a81-4e5c-a38f-ea93a16f6d7c",
+    "title": "PowerShell Base64 Encoded FromBase64String Cmdlet",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "f26c6093-6f14-4b12-800f-0fcb46f5ffd0",
+    "title": "Malicious Base64 Encoded PowerShell Keywords in Command Lines",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "d7bcd677-645d-4691-a8d4-7a5602b780d1",
+    "title": "Potential PowerShell Command Line Obfuscation",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "98767d61-b2e8-4d71-b661-e36783ee24c1",
+    "title": "Gzip Archive Decode Via PowerShell",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "85b0b087-eddf-4a2b-b033-d771fa2b9775",
+    "title": "PowerShell Download and Execution Cradles",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "3b6ab547-8ec2-4991-b9d2-2b06702a48d7",
+    "title": "PowerShell Download Pattern",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "fb843269-508c-4b76-8b8d-88679db22ce7",
+    "title": "Suspicious Execution of Powershell with Base64",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "e32d4572-9826-4738-b651-95fa63747e8a",
+    "title": "Base64 Encoded PowerShell Command Detected",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "d75d6b6b-adb9-48f7-824b-ac2e786efe1f",
+    "title": "Suspicious FromBase64String Usage On Gzip Archive - Process Creation",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "536e2947-3729-478c-9903-745aaffe60d2",
+    "title": "Suspicious PowerShell Invocations - Specific - ProcessCreation",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "f4bbd493-b796-416e-bbf2-121235348529",
+    "title": "Non Interactive PowerShell Process Spawned",
+    "level": "low",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 6,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "e6c54d94-498c-4562-a37c-b469d8e9a275",
+    "title": "Suspicious PowerShell Download and Execute Pattern",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "754ed792-634f-40ae-b3bc-e0448d33f695",
+    "title": "Suspicious PowerShell Parent Process",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 4,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "867356ee-9352-41c9-a8f2-1be690d78216",
+    "title": "Potentially Suspicious Regsvr32 HTTP/FTP Pattern",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 3,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "6f0947a4-1c5e-4e0d-8ac7-53159b8f23ca",
+    "title": "Potentially Suspicious Child Process Of Regsvr32",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   }
+  ],
+  "top_benign": [
+   {
+    "id": "ba1f7802-adc7-48b4-9ecb-81e227fddfd5",
+    "title": "Potential Network Sniffing Activity Using Network Tools",
+    "level": "medium",
+    "train": 5,
+    "calibrate": 2,
+    "test_background": 3,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 17,
+    "benign_total": 10
+   },
+   {
+    "id": "de587dce-915e-4218-aac4-835ca6af6f70",
+    "title": "Potential Persistence Attempt Via Run Keys Using Reg.EXE",
+    "level": "medium",
+    "train": 4,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 5
+   },
+   {
+    "id": "24357373-078f-44ed-9ac4-6d334a668a11",
+    "title": "Direct Autorun Keys Modification",
+    "level": "medium",
+    "train": 4,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 5
+   },
+   {
+    "id": "2a072a96-a086-49fa-bcb5-15cc5a619093",
+    "title": "Start Windows Service Via Net.EXE",
+    "level": "low",
+    "train": 2,
+    "calibrate": 0,
+    "test_background": 2,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 8,
+    "benign_total": 4
+   },
+   {
+    "id": "970007b7-ce32-49d0-a4a4-fbef016950bd",
+    "title": "Potential Configuration And Service Reconnaissance Via Reg.EXE",
+    "level": "medium",
+    "train": 2,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 3
+   },
+   {
+    "id": "a96970af-f126-420d-90e1-d37bf25e50e1",
+    "title": "Use Short Name Path in Image",
+    "level": "medium",
+    "train": 3,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 3
+   },
+   {
+    "id": "16905e21-66ee-42fe-b256-1318ada2d770",
+    "title": "Start of NT Virtual DOS Machine",
+    "level": "medium",
+    "train": 1,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 1
+   },
+   {
+    "id": "1193d960-2369-499f-a158-7b50a31df682",
+    "title": "Potential Suspicious Browser Launch From Document Reader Process",
+    "level": "medium",
+    "train": 0,
+    "calibrate": 1,
+    "test_background": 0,
+    "attack_capture_attack": 0,
+    "attack_capture_benign": 0,
+    "benign_total": 1
+   },
+   {
+    "id": "03cc0c25-389f-4bf8-b48d-11878079f1ca",
+    "title": "Suspicious MSHTA Child Process",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 2,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   },
+   {
+    "id": "438025f9-5856-4663-83f7-52f878a70a50",
+    "title": "Suspicious Microsoft Office Child Process",
+    "level": "high",
+    "train": 0,
+    "calibrate": 0,
+    "test_background": 0,
+    "attack_capture_attack": 4,
+    "attack_capture_benign": 0,
+    "benign_total": 0
+   }
+  ]
+ },
+ "variants": {
+  "L1": {
+   "ap": 0.0678223574495263,
+   "attacks": {
+    "h1-m1": {
+     "observable": 15,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h1-m2": {
+     "observable": 7,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h1-m3": {
+     "observable": 7,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h1-m4": {
+     "observable": 7,
+     "medium_plus": 0.14285714285714285,
+     "high_plus": 0.0
+    },
+    "h1-m5": {
+     "observable": 33,
+     "medium_plus": 0.06060606060606061,
+     "high_plus": 0.06060606060606061
+    },
+    "h1-m6": {
+     "observable": 11,
+     "medium_plus": 0.18181818181818182,
+     "high_plus": 0.09090909090909091
+    },
+    "h1-s1": {
+     "observable": 13,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h1-s2": {
+     "observable": 7,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h1-s3": {
+     "observable": 16,
+     "medium_plus": 0.1875,
+     "high_plus": 0.0625
+    },
+    "h1-s4": {
+     "observable": 20,
+     "medium_plus": 0.1,
+     "high_plus": 0.1
+    },
+    "h2-m1": {
+     "observable": 5,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h2-m2": {
+     "observable": 5,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h2-m3": {
+     "observable": 4,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h2-m4": {
+     "observable": 3,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h2-m5": {
+     "observable": 3,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    },
+    "h2-m6": {
+     "observable": 4,
+     "medium_plus": 0.0,
+     "high_plus": 0.0
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": 0.0,
+     "fa_week_high_plus": 0.0
+    },
+    "h2": {
+     "fa_week_medium_plus": 0.0,
+     "fa_week_high_plus": 0.0
+    }
+   },
+   "pooled": {
+    "medium_plus": 0.0625,
+    "high_plus": 0.0375
+   }
+  },
+  "L2": {
+   "ap": {
+    "mean": 0.09146100812113207,
+    "std": 0.0035174987528831443
+   },
+   "attacks": {
+    "h1-m1": {
+     "observable": {
+      "mean": 15.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m3": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m4": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m5": {
+     "observable": {
+      "mean": 33.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m6": {
+     "observable": {
+      "mean": 11.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s1": {
+     "observable": {
+      "mean": 13.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s3": {
+     "observable": {
+      "mean": 16.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s4": {
+     "observable": {
+      "mean": 20.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m1": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m2": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m3": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m4": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m5": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m6": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2": {
+     "fa_week_medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "pooled": {
+    "medium_plus": {
+     "mean": 0.0,
+     "std": 0.0
+    },
+    "high_plus": {
+     "mean": 0.0,
+     "std": 0.0
+    }
+   }
+  },
+  "L1+L2": {
+   "ap": {
+    "mean": 0.14741558618190645,
+    "std": 0.003369874361792687
+   },
+   "attacks": {
+    "h1-m1": {
+     "observable": {
+      "mean": 15.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m3": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m4": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.14285714285714285,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m5": {
+     "observable": {
+      "mean": 33.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.06060606060606061,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.06060606060606061,
+      "std": 0.0
+     }
+    },
+    "h1-m6": {
+     "observable": {
+      "mean": 11.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.18181818181818182,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.18181818181818182,
+      "std": 0.0
+     }
+    },
+    "h1-s1": {
+     "observable": {
+      "mean": 13.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s3": {
+     "observable": {
+      "mean": 16.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.1875,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.1875,
+      "std": 0.0
+     }
+    },
+    "h1-s4": {
+     "observable": {
+      "mean": 20.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.1,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.1,
+      "std": 0.0
+     }
+    },
+    "h2-m1": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m2": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m3": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m4": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m5": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m6": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": {
+      "mean": 4.538838878186852,
+      "std": 0.0
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2": {
+     "fa_week_medium_plus": {
+      "mean": 8.395713047061847,
+      "std": 0.0
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "pooled": {
+    "medium_plus": {
+     "mean": 0.0625,
+     "std": 0.0
+    },
+    "high_plus": {
+     "mean": 0.05625,
+     "std": 0.0
+    }
+   }
+  },
+  "L1+L2+L3": {
+   "ap": {
+    "mean": 0.15516361402529583,
+    "std": 0.0028063590213132537
+   },
+   "attacks": {
+    "h1-m1": {
+     "observable": {
+      "mean": 15.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.26666666666666666,
+      "std": 0.04714045207910316
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.42857142857142855,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m3": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.42857142857142855,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-m4": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.5714285714285714,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.14285714285714285,
+      "std": 0.0
+     }
+    },
+    "h1-m5": {
+     "observable": {
+      "mean": 33.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.5818181818181818,
+      "std": 0.10141333654958493
+     },
+     "high_plus": {
+      "mean": 0.06060606060606061,
+      "std": 0.0
+     }
+    },
+    "h1-m6": {
+     "observable": {
+      "mean": 11.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.6363636363636364,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.18181818181818182,
+      "std": 0.0
+     }
+    },
+    "h1-s1": {
+     "observable": {
+      "mean": 13.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.3538461538461538,
+      "std": 0.042132504423474326
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s2": {
+     "observable": {
+      "mean": 7.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.42857142857142855,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h1-s3": {
+     "observable": {
+      "mean": 16.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.5625,
+      "std": 0.04419417382415922
+     },
+     "high_plus": {
+      "mean": 0.1875,
+      "std": 0.0
+     }
+    },
+    "h1-s4": {
+     "observable": {
+      "mean": 20.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.4600000000000001,
+      "std": 0.022360679774997894
+     },
+     "high_plus": {
+      "mean": 0.1,
+      "std": 0.0
+     }
+    },
+    "h2-m1": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.6,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m2": {
+     "observable": {
+      "mean": 5.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.56,
+      "std": 0.08944271909999157
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m3": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.25,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m4": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.6666666666666666,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m5": {
+     "observable": {
+      "mean": 3.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.39999999999999997,
+      "std": 0.14907119849998599
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2-m6": {
+     "observable": {
+      "mean": 4.0,
+      "std": 0.0
+     },
+     "medium_plus": {
+      "mean": 0.25,
+      "std": 0.0
+     },
+     "high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": {
+      "mean": 65.35927984589067,
+      "std": 17.461261803193928
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    },
+    "h2": {
+     "fa_week_medium_plus": {
+      "mean": 442.45407758015926,
+      "std": 72.80588861595648
+     },
+     "fa_week_high_plus": {
+      "mean": 0.0,
+      "std": 0.0
+     }
+    }
+   },
+   "pooled": {
+    "medium_plus": {
+     "mean": 0.48125,
+     "std": 0.030297999108852055
+    },
+    "high_plus": {
+     "mean": 0.0625,
+     "std": 0.0
+    }
+   }
+  },
+  "allow_name": {
+   "ap": 0.2582350207777635,
+   "attacks": {
+    "h1-m1": {
+     "observable": 15,
+     "medium_plus": 0.2,
+     "high_plus": 0.2
+    },
+    "h1-m2": {
+     "observable": 7,
+     "medium_plus": 0.42857142857142855,
+     "high_plus": 0.42857142857142855
+    },
+    "h1-m3": {
+     "observable": 7,
+     "medium_plus": 0.42857142857142855,
+     "high_plus": 0.42857142857142855
+    },
+    "h1-m4": {
+     "observable": 7,
+     "medium_plus": 0.2857142857142857,
+     "high_plus": 0.2857142857142857
+    },
+    "h1-m5": {
+     "observable": 33,
+     "medium_plus": 0.21212121212121213,
+     "high_plus": 0.21212121212121213
+    },
+    "h1-m6": {
+     "observable": 11,
+     "medium_plus": 0.45454545454545453,
+     "high_plus": 0.45454545454545453
+    },
+    "h1-s1": {
+     "observable": 13,
+     "medium_plus": 0.23076923076923078,
+     "high_plus": 0.23076923076923078
+    },
+    "h1-s2": {
+     "observable": 7,
+     "medium_plus": 0.42857142857142855,
+     "high_plus": 0.42857142857142855
+    },
+    "h1-s3": {
+     "observable": 16,
+     "medium_plus": 0.4375,
+     "high_plus": 0.4375
+    },
+    "h1-s4": {
+     "observable": 20,
+     "medium_plus": 0.25,
+     "high_plus": 0.25
+    },
+    "h2-m1": {
+     "observable": 5,
+     "medium_plus": 0.4,
+     "high_plus": 0.4
+    },
+    "h2-m2": {
+     "observable": 5,
+     "medium_plus": 0.4,
+     "high_plus": 0.4
+    },
+    "h2-m3": {
+     "observable": 4,
+     "medium_plus": 0.5,
+     "high_plus": 0.5
+    },
+    "h2-m4": {
+     "observable": 3,
+     "medium_plus": 0.6666666666666666,
+     "high_plus": 0.6666666666666666
+    },
+    "h2-m5": {
+     "observable": 3,
+     "medium_plus": 0.6666666666666666,
+     "high_plus": 0.6666666666666666
+    },
+    "h2-m6": {
+     "observable": 4,
+     "medium_plus": 0.5,
+     "high_plus": 0.5
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": 0.0,
+     "fa_week_high_plus": 0.0
+    },
+    "h2": {
+     "fa_week_medium_plus": 8.395713047061847,
+     "fa_week_high_plus": 8.395713047061847
+    }
+   },
+   "pooled": {
+    "medium_plus": 0.33125,
+    "high_plus": 0.33125
+   }
+  },
+  "allow_pair": {
+   "ap": 0.2404433458047339,
+   "attacks": {
+    "h1-m1": {
+     "observable": 15,
+     "medium_plus": 0.26666666666666666,
+     "high_plus": 0.26666666666666666
+    },
+    "h1-m2": {
+     "observable": 7,
+     "medium_plus": 0.5714285714285714,
+     "high_plus": 0.5714285714285714
+    },
+    "h1-m3": {
+     "observable": 7,
+     "medium_plus": 0.5714285714285714,
+     "high_plus": 0.5714285714285714
+    },
+    "h1-m4": {
+     "observable": 7,
+     "medium_plus": 0.42857142857142855,
+     "high_plus": 0.42857142857142855
+    },
+    "h1-m5": {
+     "observable": 33,
+     "medium_plus": 0.24242424242424243,
+     "high_plus": 0.24242424242424243
+    },
+    "h1-m6": {
+     "observable": 11,
+     "medium_plus": 0.5454545454545454,
+     "high_plus": 0.5454545454545454
+    },
+    "h1-s1": {
+     "observable": 13,
+     "medium_plus": 0.3076923076923077,
+     "high_plus": 0.3076923076923077
+    },
+    "h1-s2": {
+     "observable": 7,
+     "medium_plus": 0.5714285714285714,
+     "high_plus": 0.5714285714285714
+    },
+    "h1-s3": {
+     "observable": 16,
+     "medium_plus": 0.5,
+     "high_plus": 0.5
+    },
+    "h1-s4": {
+     "observable": 20,
+     "medium_plus": 0.35,
+     "high_plus": 0.35
+    },
+    "h2-m1": {
+     "observable": 5,
+     "medium_plus": 0.4,
+     "high_plus": 0.4
+    },
+    "h2-m2": {
+     "observable": 5,
+     "medium_plus": 0.4,
+     "high_plus": 0.4
+    },
+    "h2-m3": {
+     "observable": 4,
+     "medium_plus": 0.5,
+     "high_plus": 0.5
+    },
+    "h2-m4": {
+     "observable": 3,
+     "medium_plus": 0.6666666666666666,
+     "high_plus": 0.6666666666666666
+    },
+    "h2-m5": {
+     "observable": 3,
+     "medium_plus": 0.6666666666666666,
+     "high_plus": 0.6666666666666666
+    },
+    "h2-m6": {
+     "observable": 4,
+     "medium_plus": 0.5,
+     "high_plus": 0.5
+    }
+   },
+   "hosts": {
+    "h1": {
+     "fa_week_medium_plus": 0.0,
+     "fa_week_high_plus": 0.0
+    },
+    "h2": {
+     "fa_week_medium_plus": 33.58285218824739,
+     "fa_week_high_plus": 33.58285218824739
+    }
+   },
+   "pooled": {
+    "medium_plus": 0.4,
+    "high_plus": 0.4
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+numpy==1.26.4
+pandas==2.2.2
+pyarrow==17.0.0
+pysigma==2.0.1
+pysigma-backend-sqlite==2.1.1
+matplotlib==3.9.0

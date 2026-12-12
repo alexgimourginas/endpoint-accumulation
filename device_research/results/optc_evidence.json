@@ -1,0 +1,334 @@
+{
+ "field_coverage": {
+  "Image": 1.0,
+  "CommandLine": 0.9996272896686514,
+  "ParentImage": 0.9935518082511401,
+  "ParentCommandLine": 0.9871369483205309,
+  "User": 1.0,
+  "IntegrityLevel": 0.0,
+  "ProcessId": 1.0,
+  "ParentProcessId": 1.0,
+  "ProcessGuid": 1.0,
+  "OriginalFileName": 0.0,
+  "Description": 0.0,
+  "Product": 0.0,
+  "Company": 0.0,
+  "FileVersion": 0.0,
+  "Hashes": 0.0,
+  "CurrentDirectory": 0.0,
+  "LogonId": 0.0,
+  "ParentUser": 0.9876338954289956,
+  "TerminalSessionId": 0.0
+ },
+ "missing_fields": [
+  "Company",
+  "CurrentDirectory",
+  "Description",
+  "FileVersion",
+  "Hashes",
+  "IntegrityLevel",
+  "LogonId",
+  "OriginalFileName",
+  "Product",
+  "TerminalSessionId"
+ ],
+ "rules_usable": 1192,
+ "rules_needing_missing_field": 680,
+ "rules_only_missing_fields": 11,
+ "rules_fired": [
+  {
+   "title": "Execution Of Non-Existing File",
+   "train": 51229,
+   "test_background": 58817,
+   "attack": 20
+  },
+  {
+   "title": "Local Accounts Discovery",
+   "train": 7484,
+   "test_background": 6211,
+   "attack": 8
+  },
+  {
+   "title": "Process Creation Using Sysnative Folder",
+   "train": 14967,
+   "test_background": 12422,
+   "attack": 0
+  },
+  {
+   "title": "Group Membership Reconnaissance Via Whoami.EXE",
+   "train": 0,
+   "test_background": 0,
+   "attack": 8
+  },
+  {
+   "title": "HackTool - Empire PowerShell Launch Parameters",
+   "train": 0,
+   "test_background": 2,
+   "attack": 7
+  },
+  {
+   "title": "Suspicious Execution of Powershell with Base64",
+   "train": 11,
+   "test_background": 8,
+   "attack": 6
+  },
+  {
+   "title": "Non Interactive PowerShell Process Spawned",
+   "train": 11,
+   "test_background": 5,
+   "attack": 6
+  },
+  {
+   "title": "Recon Command Output Piped To Findstr.EXE",
+   "train": 6806,
+   "test_background": 5573,
+   "attack": 0
+  },
+  {
+   "title": "User Added to Local Administrators Group",
+   "train": 0,
+   "test_background": 0,
+   "attack": 3
+  },
+  {
+   "title": "Whoami.EXE Execution Anomaly",
+   "train": 0,
+   "test_background": 0,
+   "attack": 2
+  },
+  {
+   "title": "User Added to Remote Desktop Users Group",
+   "train": 0,
+   "test_background": 2,
+   "attack": 1
+  },
+  {
+   "title": "HackTool - Empire PowerShell UAC Bypass",
+   "train": 0,
+   "test_background": 1,
+   "attack": 1
+  },
+  {
+   "title": "Unusual Parent Process For Cmd.EXE",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Dynamic .NET Compilation Via Csc.EXE",
+   "train": 5,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Suspicious Microsoft Office Child Process",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Potential RDP Tunneling Via Plink",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Abused Debug Privilege by Arbitrary Parent Processes",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Potential Remote Desktop Tunneling",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Windows Shell/Scripting Processes Spawning Suspicious Programs",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell",
+   "train": 0,
+   "test_background": 0,
+   "attack": 1
+  },
+  {
+   "title": "System File Execution Location Anomaly",
+   "train": 144,
+   "test_background": 323,
+   "attack": 0
+  },
+  {
+   "title": "Python Inline Command Execution",
+   "train": 103,
+   "test_background": 208,
+   "attack": 0
+  },
+  {
+   "title": "Potentially Suspicious GoogleUpdate Child Process",
+   "train": 9,
+   "test_background": 70,
+   "attack": 0
+  },
+  {
+   "title": "Conhost Spawned By Uncommon Parent Process",
+   "train": 5,
+   "test_background": 61,
+   "attack": 0
+  },
+  {
+   "title": "Windows Processes Suspicious Parent Directory",
+   "train": 60,
+   "test_background": 59,
+   "attack": 0
+  },
+  {
+   "title": "Execution of Suspicious File Type Extension",
+   "train": 21,
+   "test_background": 20,
+   "attack": 0
+  },
+  {
+   "title": "Uncommon Svchost Parent Process",
+   "train": 37,
+   "test_background": 19,
+   "attack": 0
+  },
+  {
+   "title": "Potentially Suspicious Child Processes Spawned by ConHost",
+   "train": 0,
+   "test_background": 9,
+   "attack": 0
+  },
+  {
+   "title": "Suspicious PowerShell Parameter Substring",
+   "train": 0,
+   "test_background": 6,
+   "attack": 0
+  },
+  {
+   "title": "Suspicious Process Parents",
+   "train": 8,
+   "test_background": 6,
+   "attack": 0
+  },
+  {
+   "title": "Verclsid.exe Runs COM Object",
+   "train": 3,
+   "test_background": 2,
+   "attack": 0
+  },
+  {
+   "title": "Potential Meterpreter/CobaltStrike Activity",
+   "train": 0,
+   "test_background": 1,
+   "attack": 0
+  },
+  {
+   "title": "Suspicious Userinit Child Process",
+   "train": 1,
+   "test_background": 1,
+   "attack": 0
+  },
+  {
+   "title": "Uncommon Userinit Child Process",
+   "train": 1,
+   "test_background": 1,
+   "attack": 0
+  },
+  {
+   "title": "File Deletion Via Del",
+   "train": 7,
+   "test_background": 0,
+   "attack": 0
+  },
+  {
+   "title": "Read Contents From Stdin Via Cmd.EXE",
+   "train": 21,
+   "test_background": 0,
+   "attack": 0
+  },
+  {
+   "title": "Change PowerShell Policies to an Insecure Level",
+   "train": 11,
+   "test_background": 0,
+   "attack": 0
+  },
+  {
+   "title": "Potential Lateral Movement via Windows Remote Shell",
+   "train": 11,
+   "test_background": 0,
+   "attack": 0
+  }
+ ],
+ "source_rates": {
+  "sigma": {
+   "train": {
+    "nonzero": 0.0036293270264459256,
+    "mean_points": 0.12719000364570002
+   },
+   "test_background": {
+    "nonzero": 0.0035649787743040084,
+    "mean_points": 0.12269340604220536
+   },
+   "attack": {
+    "nonzero": 0.04684684684684685,
+    "mean_points": 2.2875491667634478
+   }
+  },
+  "novelty": {
+   "train": {
+    "nonzero": 0.0021586755536443774,
+    "mean_points": 0.044441466766311215
+   },
+   "test_background": {
+    "nonzero": 0.0005347468161456012,
+    "mean_points": 0.010984039005396965
+   },
+   "attack": {
+    "nonzero": 0.06846846846846846,
+    "mean_points": 1.3971472887145806
+   }
+  },
+  "autoencoder": {
+   "train": {
+    "nonzero": 0.009983229413029458,
+    "mean_points": 0.1817308414060958
+   },
+   "test_background": {
+    "nonzero": 0.008465886436662993,
+    "mean_points": 0.15031889986122235
+   },
+   "attack": {
+    "nonzero": 0.6742342342342342,
+    "mean_points": 12.075728058757887
+   }
+  }
+ },
+ "count_features": [
+  "file_create",
+  "file_delete",
+  "file_modify",
+  "file_read",
+  "file_rename",
+  "file_write",
+  "flow_message",
+  "flow_open",
+  "flow_start",
+  "module_load",
+  "process_create",
+  "process_open",
+  "reg_add",
+  "reg_edit",
+  "reg_remove",
+  "shell_command",
+  "task_create",
+  "task_start",
+  "thread_create",
+  "thread_remote_create"
+ ]
+}

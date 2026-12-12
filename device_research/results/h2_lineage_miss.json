@@ -1,0 +1,2569 @@
+{
+ "thresholds": {
+  "1": 203.26002898453896,
+  "2": 203.2600289845389,
+  "5": 101.56525607712028
+ },
+ "attacks": {
+  "h1-m1": {
+   "processes": [
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 0.015599727630615234,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 2.5272042751312256,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 10.920019149780273,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 30.354929208755493,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 62.64677619934082,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 62.65277671813965,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "python.exe",
+     "t_from_first_s": 73.78241300582886,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 17.22578151592293
+     },
+     "fused": 17.22578151592293,
+     "lineage": 17.22578151592293
+    },
+    {
+     "image": "excel.exe",
+     "t_from_first_s": 1762.7348935604095,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "plugin-container.exe",
+     "t_from_first_s": 4868.404727220535,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "audiodg.exe",
+     "t_from_first_s": 4869.818808078766,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 4978.42484498024,
+     "parent": "plugin-container.exe",
+     "parent_is_attack": true,
+     "raw_parent": "plugin-container.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 39.30634226378726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 4978.440445184708,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 4981.295250177383,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 87.4602334984509
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 4981.872451305389,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 134.0696956852167
+    }
+   ],
+   "peak_lineage": 134.0696956852167,
+   "peak_over_threshold": {
+    "1": 0.6595969525096089,
+    "2": 0.6595969525096091,
+    "5": 1.3200350283507898
+   }
+  },
+  "h1-m2": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "plugin-container.exe",
+     "t_from_first_s": 917.7028455734253,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "audiodg.exe",
+     "t_from_first_s": 925.0062634944916,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 985.5777280330658,
+     "parent": "plugin-container.exe",
+     "parent_is_attack": true,
+     "raw_parent": "plugin-container.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 39.30634226378726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 985.5847282409668,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 988.4298911094666,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 87.4602334984509
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 989.0489263534546,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 134.0696956852167
+    }
+   ],
+   "peak_lineage": 134.0696956852167,
+   "peak_over_threshold": {
+    "1": 0.6595969525096089,
+    "2": 0.6595969525096091,
+    "5": 1.3200350283507898
+   }
+  },
+  "h1-m3": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "plugin-container.exe",
+     "t_from_first_s": 1285.8638453483582,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "audiodg.exe",
+     "t_from_first_s": 1288.5569994449615,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1370.0716619491577,
+     "parent": "plugin-container.exe",
+     "parent_is_attack": true,
+     "raw_parent": "plugin-container.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 39.30634226378726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1371.2447288036346,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1375.5739767551422,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 87.4602334984509
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1376.2350142002106,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 134.0696956852167
+    }
+   ],
+   "peak_lineage": 134.0696956852167,
+   "peak_over_threshold": {
+    "1": 0.6595969525096089,
+    "2": 0.6595969525096091,
+    "5": 1.3200350283507898
+   }
+  },
+  "h1-m4": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "excel.exe",
+     "t_from_first_s": 226.27795934677124,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 911.865400314331,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1034.4995267391205,
+     "parent": "winword.exe",
+     "parent_is_attack": true,
+     "raw_parent": "winword.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 69.14805147977816,
+     "lineage": 85.79920940897536
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1034.5151269435883,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1037.4011318683624,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 133.95310064363903
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1037.9627327919006,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 180.5625628304048
+    }
+   ],
+   "peak_lineage": 180.5625628304048,
+   "peak_over_threshold": {
+    "1": 0.8883328597977291,
+    "2": 0.8883328597977294,
+    "5": 1.7777985287931581
+   }
+  },
+  "h1-m5": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 34.59068846702576,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "excel.exe",
+     "t_from_first_s": 205.7980432510376,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 585.1797425746918,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "mshta.exe",
+     "t_from_first_s": 604.4318435192108,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 898.1340029239655,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "mshta.exe",
+     "t_from_first_s": 903.5513129234314,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "lsass.exe",
+     "t_from_first_s": 1089.0419535636902,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "wininit.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 15.548030868588441
+     },
+     "fused": 15.548030868588441,
+     "lineage": 15.548030868588441
+    },
+    {
+     "image": "taskhost.exe",
+     "t_from_first_s": 1089.0519535541534,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "services.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 24.753000568169362
+     },
+     "fused": 24.753000568169362,
+     "lineage": 24.753000568169362
+    },
+    {
+     "image": "explorer.exe",
+     "t_from_first_s": 1089.0519535541534,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "userinit.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 3.0603550854763375
+     },
+     "fused": 3.0603550854763375,
+     "lineage": 3.0603550854763375
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1101.6341993808746,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1102.5390012264252,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1102.5702011585236,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1105.393806219101,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1105.4094059467316,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1107.9054102897644,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "python.exe",
+     "t_from_first_s": 1126.578643321991,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 17.22578151592293
+     },
+     "fused": 17.22578151592293,
+     "lineage": 17.22578151592293
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 1140.8370683193207,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 1142.5540714263916,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 1165.7738134860992,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 1178.584546327591,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "dllhost.exe",
+     "t_from_first_s": 1183.5138285160065,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "svchost.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 1387.8912913799286,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "osppsvc.exe",
+     "t_from_first_s": 1393.8817019462585,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "services.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "mshta.exe",
+     "t_from_first_s": 1409.466129541397,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "svchost.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 1410.114130973816,
+     "parent": "mshta.exe",
+     "parent_is_attack": true,
+     "raw_parent": "mshta.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 70.15829078400908,
+     "lineage": 70.15829078400908
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1410.1241309642792,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 1411.826533317566,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 69.14805147977816,
+     "lineage": 139.30634226378726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1411.826533317566,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1523.2667286396027,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 158.45439374356542
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1523.2823288440704,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1526.1059339046478,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 206.60828497822905
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1526.6519348621368,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 253.21774716499485
+    }
+   ],
+   "peak_lineage": 253.21774716499485,
+   "peak_over_threshold": {
+    "1": 1.2457823037320137,
+    "2": 1.2457823037320142,
+    "5": 2.4931532390635844
+   }
+  },
+  "h1-m6": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "excel.exe",
+     "t_from_first_s": 197.70228743553162,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 853.2762250900269,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "eqnedt32.exe",
+     "t_from_first_s": 863.3226425647736,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "regsvr32.exe",
+     "t_from_first_s": 863.5098428726196,
+     "parent": "eqnedt32.exe",
+     "parent_is_attack": true,
+     "raw_parent": "eqnedt32.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.92751807794535
+     },
+     "fused": 86.08580886195443,
+     "lineage": 106.24409964596353
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 879.0942702293396,
+     "parent": "regsvr32.exe",
+     "parent_is_attack": true,
+     "raw_parent": "regsvr32.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 70.15829078400908,
+     "lineage": 176.4023904299726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 879.0942702293396,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 970.6508309841156,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 195.55044190975076
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 970.6508309841156,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 973.4900360107422,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 243.7043331444144
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 974.0360372066498,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 290.3137953311802
+    }
+   ],
+   "peak_lineage": 290.3137953311802,
+   "peak_over_threshold": {
+    "1": 1.4282876804728932,
+    "2": 1.4282876804728935,
+    "5": 2.8583967248676045
+   }
+  },
+  "h1-s1": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 92.95931696891785,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 93.02432060241699,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "python.exe",
+     "t_from_first_s": 105.44303107261658,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 17.22578151592293
+     },
+     "fused": 17.22578151592293,
+     "lineage": 17.22578151592293
+    },
+    {
+     "image": "audiodg.exe",
+     "t_from_first_s": 366.4121856689453,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "taskhost.exe",
+     "t_from_first_s": 425.61957240104675,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 15.821785343388957
+     },
+     "fused": 15.821785343388957,
+     "lineage": 15.821785343388957
+    },
+    {
+     "image": "plugin-container.exe",
+     "t_from_first_s": 786.3048377037048,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "excel.exe",
+     "t_from_first_s": 896.639612197876,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "osppsvc.exe",
+     "t_from_first_s": 898.8704161643982,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1140.898764371872,
+     "parent": "plugin-container.exe",
+     "parent_is_attack": true,
+     "raw_parent": "plugin-container.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1140.9137651920319,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1150.954339504242,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 68.31218201867273
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1152.2184119224548,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 114.92164420543853
+    }
+   ],
+   "peak_lineage": 114.92164420543853,
+   "peak_over_threshold": {
+    "1": 0.5653922454875773,
+    "2": 0.5653922454875774,
+    "5": 1.1315054837077012
+   }
+  },
+  "h1-s2": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "plugin-container.exe",
+     "t_from_first_s": 1513.0583691596985,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "audiodg.exe",
+     "t_from_first_s": 1513.6544032096863,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1582.4023354053497,
+     "parent": "plugin-container.exe",
+     "parent_is_attack": true,
+     "raw_parent": "plugin-container.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 39.30634226378726
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1582.4153361320496,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1585.79052901268,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 87.4602334984509
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1587.217610836029,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 134.0696956852167
+    }
+   ],
+   "peak_lineage": 134.0696956852167,
+   "peak_over_threshold": {
+    "1": 0.6595969525096089,
+    "2": 0.6595969525096091,
+    "5": 1.3200350283507898
+   }
+  },
+  "h1-s3": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 1.9198036193847656,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 38.76035284996033,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "taskhost.exe",
+     "t_from_first_s": 124.08123254776001,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 11.43935055077544
+     },
+     "fused": 11.43935055077544,
+     "lineage": 11.43935055077544
+    },
+    {
+     "image": "schtasks.exe",
+     "t_from_first_s": 125.20829725265503,
+     "parent": "wsqmcons.exe",
+     "parent_is_attack": false,
+     "raw_parent": "wsqmcons.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "dllhost.exe",
+     "t_from_first_s": 625.9547202587128,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 635.7632811069489,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "eqnedt32.exe",
+     "t_from_first_s": 641.8626301288605,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "regsvr32.exe",
+     "t_from_first_s": 642.0006380081177,
+     "parent": "eqnedt32.exe",
+     "parent_is_attack": true,
+     "raw_parent": "eqnedt32.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.92751807794535
+     },
+     "fused": 86.08580886195443,
+     "lineage": 106.24409964596353
+    },
+    {
+     "image": "eqnedt32.exe",
+     "t_from_first_s": 813.8122086524963,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "regsvr32.exe",
+     "t_from_first_s": 813.8902087211609,
+     "parent": "eqnedt32.exe",
+     "parent_is_attack": true,
+     "raw_parent": "eqnedt32.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 0.0,
+      "autoencoder": 15.92751807794535
+     },
+     "fused": 65.92751807794534,
+     "lineage": 65.92751807794534
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 814.1398091316223,
+     "parent": "regsvr32.exe",
+     "parent_is_attack": true,
+     "raw_parent": "regsvr32.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 70.15829078400908,
+     "lineage": 136.08580886195446
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 875.1983165740967,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 155.2338603417326
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 875.1983165740967,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 878.0531215667725,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 203.38775157639625
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 878.6147224903107,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 249.99721376316205
+    }
+   ],
+   "peak_lineage": 249.99721376316205,
+   "peak_over_threshold": {
+    "1": 1.2299379027549886,
+    "2": 1.229937902754989,
+    "5": 2.4614442322021497
+   }
+  },
+  "h1-s4": {
+   "processes": [
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 2.4336042404174805,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 7.8156139850616455,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 7.831213712692261,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "python.exe",
+     "t_from_first_s": 21.16923713684082,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 17.22578151592293
+     },
+     "fused": 17.22578151592293,
+     "lineage": 17.22578151592293
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 24.13324236869812,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 48.808369398117065,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 945.9261541366577,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 1046.899929523468,
+     "parent": "werfault.exe",
+     "parent_is_attack": false,
+     "raw_parent": "werfault.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 54.93863837865008
+    },
+    {
+     "image": "winword.exe",
+     "t_from_first_s": 1172.9661400318146,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "mshta.exe",
+     "t_from_first_s": 1229.0353472232819,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 20.158290784009086,
+     "lineage": 20.158290784009086
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 1233.1505825519562,
+     "parent": "mshta.exe",
+     "parent_is_attack": true,
+     "raw_parent": "mshta.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 0.0
+     },
+     "fused": 70.15829078400908,
+     "lineage": 90.31658156801817
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1233.1625831127167,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "powershell.exe",
+     "t_from_first_s": 1237.9568574428558,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 50.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 69.14805147977816,
+     "lineage": 159.46463304779633
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1237.9638578891754,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "cmd.exe",
+     "t_from_first_s": 1296.7524282932281,
+     "parent": "powershell.exe",
+     "parent_is_attack": true,
+     "raw_parent": "powershell.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 0.0
+     },
+     "fused": 19.148051479778168,
+     "lineage": 178.6126845275745
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1296.757428407669,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1299.1975679397583,
+     "parent": "cmd.exe",
+     "parent_is_attack": true,
+     "raw_parent": "cmd.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 27.995600450654557
+     },
+     "fused": 48.15389123466365,
+     "lineage": 226.76657576223812
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1299.862606048584,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 29.958304257568596
+     },
+     "fused": 46.6094621867658,
+     "lineage": 273.37603794900394
+    }
+   ],
+   "peak_lineage": 273.37603794900394,
+   "peak_over_threshold": {
+    "1": 1.3449571925909662,
+    "2": 1.3449571925909667,
+    "5": 2.6916294853963123
+   }
+  },
+  "h2-m1": {
+   "processes": [
+    {
+     "image": "explorer.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "userinit.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 3.0603550854763375
+     },
+     "fused": 3.0603550854763375,
+     "lineage": 3.0603550854763375
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 28.25626850128174,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 18660.211203336716,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 52.40634814646849
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 18660.244204998016,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 18661.474275112152,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 84.77672315643983
+    }
+   ],
+   "peak_lineage": 84.77672315643983,
+   "peak_over_threshold": {
+    "1": 0.4170850687170196,
+    "2": 0.4170850687170197,
+    "5": 0.8347020076635988
+   }
+  },
+  "h2-m2": {
+   "processes": [
+    {
+     "image": "explorer.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "userinit.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 19.148051479778168,
+      "autoencoder": 3.0603550854763375
+     },
+     "fused": 22.208406565254506,
+     "lineage": 22.208406565254506
+    },
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 25.94385075569153,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": "explorer.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 0.0
+     },
+     "fused": 16.651157929197193,
+     "lineage": 16.651157929197193
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 2777.7318801879883,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 52.40634814646849
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 2777.801884174347,
+     "parent": "csrss.exe",
+     "parent_is_attack": false,
+     "raw_parent": "csrss.exe",
+     "link": "pid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 2779.960007429123,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 84.77672315643983
+    }
+   ],
+   "peak_lineage": 84.77672315643983,
+   "peak_over_threshold": {
+    "1": 0.4170850687170196,
+    "2": 0.4170850687170197,
+    "5": 0.8347020076635988
+   }
+  },
+  "h2-m3": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 18993.87853384018,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 35.755190217271306
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 18993.92553639412,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 18995.25861263275,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 68.12556522724262
+    }
+   ],
+   "peak_lineage": 68.12556522724262,
+   "peak_over_threshold": {
+    "1": 0.33516459467013365,
+    "2": 0.33516459467013376,
+    "5": 0.6707565939233558
+   }
+  },
+  "h2-m4": {
+   "processes": [
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 35.755190217271306
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 0.034001827239990234,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1.2420709133148193,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 68.12556522724262
+    }
+   ],
+   "peak_lineage": 68.12556522724262,
+   "peak_over_threshold": {
+    "1": 0.33516459467013365,
+    "2": 0.33516459467013376,
+    "5": 0.6707565939233558
+   }
+  },
+  "h2-m5": {
+   "processes": [
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 35.755190217271306
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 0.031199932098388672,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1.076401948928833,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 68.12556522724262
+    }
+   ],
+   "peak_lineage": 68.12556522724262,
+   "peak_over_threshold": {
+    "1": 0.33516459467013365,
+    "2": 0.33516459467013376,
+    "5": 0.6707565939233558
+   }
+  },
+  "h2-m6": {
+   "processes": [
+    {
+     "image": "firefox.exe",
+     "t_from_first_s": 0.0,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1282.954588651657,
+     "parent": "firefox.exe",
+     "parent_is_attack": true,
+     "raw_parent": "firefox.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 20.158290784009086,
+      "autoencoder": 15.596899433262218
+     },
+     "fused": 35.755190217271306,
+     "lineage": 35.755190217271306
+    },
+    {
+     "image": "conhost.exe",
+     "t_from_first_s": 1282.9975912570953,
+     "parent": null,
+     "parent_is_attack": false,
+     "raw_parent": null,
+     "link": "none",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 0.0,
+      "autoencoder": 0.0
+     },
+     "fused": 0.0,
+     "lineage": 0.0
+    },
+    {
+     "image": "payload.exe",
+     "t_from_first_s": 1284.3246672153473,
+     "parent": "payload.exe",
+     "parent_is_attack": true,
+     "raw_parent": "payload.exe",
+     "link": "guid",
+     "points": {
+      "sigma": 0.0,
+      "novelty": 16.651157929197193,
+      "autoencoder": 15.719217080774126
+     },
+     "fused": 32.37037500997131,
+     "lineage": 68.12556522724262
+    }
+   ],
+   "peak_lineage": 68.12556522724262,
+   "peak_over_threshold": {
+    "1": 0.33516459467013365,
+    "2": 0.33516459467013376,
+    "5": 0.6707565939233558
+   }
+  }
+ }
+}

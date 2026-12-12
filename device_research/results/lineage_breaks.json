@@ -1,0 +1,944 @@
+{
+ "attacks": {
+  "h1-m1": {
+   "processes": 11,
+   "console_hosts": 4,
+   "components": 5,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "cmd.exe",
+     "command_line": "C:\\Windows\\system32\\cmd.exe /c \"\"C:\\Users\\aalsahee\\Desktop\\start_dns_logs.bat\" \"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1544,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 1,
+     "time_from_first_s": 10.920019149780273,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1544,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 62.64677619934082,
+     "image": "cmd.exe",
+     "command_line": "\"C:\\Windows\\System32\\cmd.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1544,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 5,
+     "time_from_first_s": 1762.7348935604095,
+     "image": "excel.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\EXCEL.EXE\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1544,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 7,
+     "time_from_first_s": 4869.818808078766,
+     "image": "audiodg.exe",
+     "command_line": "C:\\Windows\\system32\\AUDIODG.EXE 0x72c",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 844,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-m2": {
+   "processes": 6,
+   "console_hosts": 1,
+   "components": 2,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1576,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 925.0062634944916,
+     "image": "audiodg.exe",
+     "command_line": "C:\\Windows\\system32\\AUDIODG.EXE 0x85c",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 848,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-m3": {
+   "processes": 6,
+   "console_hosts": 1,
+   "components": 2,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1580,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 1288.5569994449615,
+     "image": "audiodg.exe",
+     "command_line": "C:\\Windows\\system32\\AUDIODG.EXE 0xea4",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 848,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-m4": {
+   "processes": 6,
+   "console_hosts": 1,
+   "components": 3,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 1,
+     "time_from_first_s": 226.27795934677124,
+     "image": "excel.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\EXCEL.EXE\" /dde",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 911.865400314331,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" /n \"C:\\Users\\aalsahee\\Downloads\\m4\\msf.rtf\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 1
+    }
+   ]
+  },
+  "h1-m5": {
+   "processes": 26,
+   "console_hosts": 7,
+   "components": 12,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1680,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 205.7980432510376,
+     "image": "excel.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\EXCEL.EXE\" /dde",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1680,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 585.1797425746918,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" /n \"C:\\Users\\aalsahee\\Downloads\\m5\\msf.doc\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1680,
+     "sigma": [],
+     "novelty_keys": 1
+    },
+    {
+     "order": 4,
+     "time_from_first_s": 604.4318435192108,
+     "image": "mshta.exe",
+     "command_line": "C:\\Windows\\System32\\mshta.exe -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 3
+    },
+    {
+     "order": 5,
+     "time_from_first_s": 898.1340029239655,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" /n \"C:\\Users\\aalsahee\\Downloads\\m5-2\\msf.doc\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1680,
+     "sigma": [],
+     "novelty_keys": 1
+    },
+    {
+     "order": 6,
+     "time_from_first_s": 903.5513129234314,
+     "image": "mshta.exe",
+     "command_line": "C:\\Windows\\System32\\mshta.exe -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 7,
+     "time_from_first_s": 1089.0419535636902,
+     "image": "lsass.exe",
+     "command_line": "C:\\Windows\\system32\\lsass.exe",
+     "parent_image": "wininit.exe",
+     "parent_kind": "non-attack process (wininit.exe)",
+     "parent_is_root": true,
+     "link_method": "guid",
+     "sysmon_parent_image": "wininit.exe",
+     "parent_pid": 424,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 8,
+     "time_from_first_s": 1089.0519535541534,
+     "image": "taskhost.exe",
+     "command_line": "\"taskhost.exe\"",
+     "parent_image": "services.exe",
+     "parent_kind": "service (services.exe)",
+     "parent_is_root": true,
+     "link_method": "guid",
+     "sysmon_parent_image": "services.exe",
+     "parent_pid": 480,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 9,
+     "time_from_first_s": 1089.0519535541534,
+     "image": "explorer.exe",
+     "command_line": "C:\\Windows\\Explorer.EXE",
+     "parent_image": "userinit.exe",
+     "parent_kind": "non-attack process (userinit.exe)",
+     "parent_is_root": false,
+     "link_method": "guid",
+     "sysmon_parent_image": "userinit.exe",
+     "parent_pid": 1492,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 17,
+     "time_from_first_s": 1183.5138285160065,
+     "image": "dllhost.exe",
+     "command_line": "C:\\Windows\\system32\\DllHost.exe /Processid:{F9717507-6651-4EDB-BFF7-AE615179BCCF}",
+     "parent_image": "svchost.exe",
+     "parent_kind": "service host (svchost.exe)",
+     "parent_is_root": true,
+     "link_method": "pid",
+     "sysmon_parent_image": "-",
+     "parent_pid": 652,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 19,
+     "time_from_first_s": 1393.8817019462585,
+     "image": "osppsvc.exe",
+     "command_line": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\OfficeSoftwareProtectionPlatform\\OSPPSVC.EXE\"",
+     "parent_image": "services.exe",
+     "parent_kind": "service (services.exe)",
+     "parent_is_root": true,
+     "link_method": "pid",
+     "sysmon_parent_image": "-",
+     "parent_pid": 480,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 20,
+     "time_from_first_s": 1409.466129541397,
+     "image": "mshta.exe",
+     "command_line": "C:\\Windows\\System32\\mshta.exe -Embedding",
+     "parent_image": "svchost.exe",
+     "parent_kind": "service host (svchost.exe)",
+     "parent_is_root": true,
+     "link_method": "pid",
+     "sysmon_parent_image": "-",
+     "parent_pid": 652,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-m6": {
+   "processes": 9,
+   "console_hosts": 2,
+   "components": 4,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 1,
+     "time_from_first_s": 197.70228743553162,
+     "image": "excel.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\EXCEL.EXE\" /dde",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 853.2762250900269,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 863.3226425647736,
+     "image": "eqnedt32.exe",
+     "command_line": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\EQUATION\\EQNEDT32.EXE\" -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 3
+    }
+   ]
+  },
+  "h1-s1": {
+   "processes": 11,
+   "console_hosts": 2,
+   "components": 7,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" -contentproc --channel=\"2192.10.652256580\\1767852033\" -greomni \"C:\\Program Files\\Mozilla Firefox\\omni.ja\" -appomn",
+     "parent_image": "firefox.exe",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "firefox.exe",
+     "parent_pid": 2192,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 1,
+     "time_from_first_s": 92.95931696891785,
+     "image": "cmd.exe",
+     "command_line": "\"C:\\Windows\\System32\\cmd.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 366.4121856689453,
+     "image": "audiodg.exe",
+     "command_line": "C:\\Windows\\system32\\AUDIODG.EXE 0x900",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 848,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 4,
+     "time_from_first_s": 425.61957240104675,
+     "image": "taskhost.exe",
+     "command_line": "\"taskhost.exe\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 484,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 5,
+     "time_from_first_s": 786.3048377037048,
+     "image": "plugin-container.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\plugin-container.exe\" --channel=\"2192.15.1267062223\\802526780\" \"C:\\Windows\\system32\\Macromed\\Flash\\NPSWF32_18_0_0_194.dll\" -gr",
+     "parent_image": "firefox.exe",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "firefox.exe",
+     "parent_pid": 2192,
+     "sigma": [],
+     "novelty_keys": 3
+    },
+    {
+     "order": 6,
+     "time_from_first_s": 896.639612197876,
+     "image": "excel.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\EXCEL.EXE\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1596,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 7,
+     "time_from_first_s": 898.8704161643982,
+     "image": "osppsvc.exe",
+     "command_line": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\OfficeSoftwareProtectionPlatform\\OSPPSVC.EXE\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 484,
+     "sigma": [],
+     "novelty_keys": 1
+    }
+   ]
+  },
+  "h1-s2": {
+   "processes": 6,
+   "console_hosts": 1,
+   "components": 2,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1664,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 2,
+     "time_from_first_s": 1513.6544032096863,
+     "image": "audiodg.exe",
+     "command_line": "C:\\Windows\\system32\\AUDIODG.EXE 0x888",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 852,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-s3": {
+   "processes": 15,
+   "console_hosts": 1,
+   "components": 7,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1604,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 124.08123254776001,
+     "image": "taskhost.exe",
+     "command_line": "taskhost.exe $(Arg0)",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 484,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 4,
+     "time_from_first_s": 125.20829725265503,
+     "image": "schtasks.exe",
+     "command_line": "C:\\Windows\\system32\\schtasks.exe /delete /f /TN \"Microsoft\\Windows\\Customer Experience Improvement Program\\Uploader\"",
+     "parent_image": "wsqmcons.exe",
+     "parent_kind": "non-attack process (wsqmcons.exe)",
+     "parent_is_root": false,
+     "link_method": "guid",
+     "sysmon_parent_image": "wsqmcons.exe",
+     "parent_pid": 5488,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 5,
+     "time_from_first_s": 625.9547202587128,
+     "image": "dllhost.exe",
+     "command_line": "C:\\Windows\\system32\\DllHost.exe /Processid:{F9717507-6651-4EDB-BFF7-AE615179BCCF}",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 6,
+     "time_from_first_s": 635.7632811069489,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" /n \"C:\\Users\\aalsahee\\Downloads\\s3take2\\msf.rtf\"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1604,
+     "sigma": [],
+     "novelty_keys": 1
+    },
+    {
+     "order": 7,
+     "time_from_first_s": 641.8626301288605,
+     "image": "eqnedt32.exe",
+     "command_line": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\EQUATION\\EQNEDT32.EXE\" -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 3
+    },
+    {
+     "order": 9,
+     "time_from_first_s": 813.8122086524963,
+     "image": "eqnedt32.exe",
+     "command_line": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\EQUATION\\EQNEDT32.EXE\" -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 648,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h1-s4": {
+   "processes": 14,
+   "console_hosts": 6,
+   "components": 7,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "cmd.exe",
+     "command_line": "C:\\Windows\\system32\\cmd.exe /c \"\"C:\\Users\\aalsahee\\Desktop\\start_dns_logs.bat\" \"",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1592,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 1,
+     "time_from_first_s": 7.8156139850616455,
+     "image": "cmd.exe",
+     "command_line": "\"C:\\Windows\\System32\\cmd.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1592,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 3,
+     "time_from_first_s": 24.13324236869812,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1592,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 5,
+     "time_from_first_s": 945.9261541366577,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1592,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 6,
+     "time_from_first_s": 1046.899929523468,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" ",
+     "parent_image": "werfault.exe",
+     "parent_kind": "non-attack process (werfault.exe)",
+     "parent_is_root": false,
+     "link_method": "guid",
+     "sysmon_parent_image": "werfault.exe",
+     "parent_pid": 528,
+     "sigma": [],
+     "novelty_keys": 1
+    },
+    {
+     "order": 7,
+     "time_from_first_s": 1172.9661400318146,
+     "image": "winword.exe",
+     "command_line": "\"C:\\Program Files\\Microsoft Office\\Office14\\WINWORD.EXE\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1592,
+     "sigma": [],
+     "novelty_keys": 0
+    },
+    {
+     "order": 8,
+     "time_from_first_s": 1229.0353472232819,
+     "image": "mshta.exe",
+     "command_line": "C:\\Windows\\System32\\mshta.exe -Embedding",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 644,
+     "sigma": [],
+     "novelty_keys": 3
+    }
+   ]
+  },
+  "h2-m1": {
+   "processes": 4,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "explorer.exe",
+     "command_line": "C:\\Windows\\Explorer.EXE",
+     "parent_image": "userinit.exe",
+     "parent_kind": "non-attack process (userinit.exe)",
+     "parent_is_root": false,
+     "link_method": "guid",
+     "sysmon_parent_image": "userinit.exe",
+     "parent_pid": 1532,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h2-m2": {
+   "processes": 4,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "explorer.exe",
+     "command_line": "C:\\Windows\\Explorer.EXE",
+     "parent_image": "userinit.exe",
+     "parent_kind": "non-attack process (userinit.exe)",
+     "parent_is_root": false,
+     "link_method": "guid",
+     "sysmon_parent_image": "userinit.exe",
+     "parent_pid": 1532,
+     "sigma": [],
+     "novelty_keys": 2
+    }
+   ]
+  },
+  "h2-m3": {
+   "processes": 3,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1568,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  },
+  "h2-m4": {
+   "processes": 2,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "payload.exe",
+     "command_line": "\"C:\\Users\\aalsahee\\Downloads\\payload.exe\" ",
+     "parent_image": "firefox.exe",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "firefox.exe",
+     "parent_pid": 3252,
+     "sigma": [],
+     "novelty_keys": 3
+    }
+   ]
+  },
+  "h2-m5": {
+   "processes": 2,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "payload.exe",
+     "command_line": "\"C:\\Users\\aalsahee\\Downloads\\payload.exe\" ",
+     "parent_image": "firefox.exe",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "firefox.exe",
+     "parent_pid": 4000,
+     "sigma": [],
+     "novelty_keys": 3
+    }
+   ]
+  },
+  "h2-m6": {
+   "processes": 3,
+   "console_hosts": 1,
+   "components": 1,
+   "breaks": [
+    {
+     "order": 0,
+     "time_from_first_s": 0.0,
+     "image": "firefox.exe",
+     "command_line": "\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" ",
+     "parent_image": "-",
+     "parent_kind": "unknown (started before the capture)",
+     "parent_is_root": false,
+     "link_method": "none",
+     "sysmon_parent_image": "-",
+     "parent_pid": 1648,
+     "sigma": [],
+     "novelty_keys": 0
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "break processes": {
+   "n": 57,
+   "sigma_share": 0.0,
+   "novel_share": 0.24561403508771928,
+   "mean_novelty_keys": 0.5087719298245614
+  },
+  "non-break attack processes": {
+   "n": 103,
+   "sigma_share": 0.0970873786407767,
+   "novel_share": 0.5145631067961165,
+   "mean_novelty_keys": 1.087378640776699
+  },
+  "benign test processes": {
+   "n": 22550,
+   "sigma_share": 0.00022172949002217295,
+   "novel_share": 0.0034146341463414634,
+   "mean_novelty_keys": 0.0066962305986696235
+  }
+ },
+ "later_break_parent_kinds": {
+  "unknown (started before the capture)": 33,
+  "non-attack process (wininit.exe)": 1,
+  "service (services.exe)": 2,
+  "non-attack process (userinit.exe)": 1,
+  "service host (svchost.exe)": 2,
+  "non-attack process (wsqmcons.exe)": 1,
+  "non-attack process (werfault.exe)": 1
+ },
+ "benign_test_new_lineage_share": 0.9650110864745011
+}
